@@ -1,0 +1,50 @@
+{
+  "status": "frozen_before_parsing_training_retrieval",
+  "creation": "Own complete Statement graph, deterministic unknown-object questions and two phrasings; no external data.",
+  "source_split_before_paraphrases": true,
+  "inputs_by_split": {
+    "train": 430,
+    "validation": 29,
+    "test": 50
+  },
+  "origins_by_split": {
+    "train": 215,
+    "validation": 29,
+    "test": 50
+  },
+  "families_by_split": {
+    "train": 100,
+    "validation": 27,
+    "test": 8
+  },
+  "languages_by_split": {
+    "train": {
+      "en": 268,
+      "ru": 162
+    },
+    "validation": {
+      "en": 19,
+      "ru": 10
+    },
+    "test": {
+      "ru": 50
+    }
+  },
+  "rejections": {
+    "partial_frame": 218284,
+    "train_sentence_or_frame_overlap_heldout": 10195,
+    "unusable_subject": 1215
+  },
+  "negative_labels": "none; unknown candidates excluded",
+  "contamination": "Train source sentence hashes and framed triple signatures excluded if found in any held-out document.",
+  "test": "50 RU questions over RU passages from new test sources; synthetic, not expert or real-user gold.",
+  "limitations": [
+    "Source quoted subject phrases make this a weak synthetic diagnostic.",
+    "Original document titles may not identify all chapters/reprints; exact sentence/triple decontamination is applied.",
+    "Previously used 50 natural questions remain regression only, never selection."
+  ],
+  "files": {
+    "inputs.jsonl": "10b0f5f2d43d4830451c514e1060f7b29eea1338e379ddfaa4b0d5785a534297",
+    "gold.jsonl": "cb91360fcec7cf15b6c6922af6e63840fbe8b7b43d8e39b026cbee865744d9e7"
+  }
+}

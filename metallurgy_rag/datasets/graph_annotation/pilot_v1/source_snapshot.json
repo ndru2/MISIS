@@ -1,0 +1,647 @@
+[
+  {
+    "sentence_uid": "D0004:P0074:B006:U00488:S02",
+    "sentence": "Во избежание этого рекомендуется на последней стадии конвертирования при варке файлштейна снижать температуру расплава в конвертере до 1220–1250 °C. Ограничение температуры способствует также уменьшению перехода кобальта в конвертерный шлак.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 74,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"способствует\",\"frame\":[],\"deprel\":\"parataxis\",\"upos\":\"VERB\",\"head_id\":4,\"id\":22,\"stanza_lemma\":\"способствовать\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act\"}",
+      "subject_inherited": false,
+      "predicate_text": "способствует",
+      "subject_text": "Ограничение температуры",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Ограничение\",\"frame\":[{\"text\":\"температуры\",\"frame\":[],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":20,\"id\":21,\"stanza_lemma\":\"температура\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing\"}],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":22,\"id\":20,\"stanza_lemma\":\"ограничение\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "uid": "D0004:P0074:B006:U00488:S02#1",
+      "predicate": "способствовать",
+      "inherited_from": "",
+      "object_text": "уменьшению также перехода кобальта шлак конвертерный",
+      "text": "Ограничение температуры способствует уменьшению также перехода кобальта шлак конвертерный",
+      "object_inherited": false,
+      "lang": "ru",
+      "sentence_uid": "D0004:P0074:B006:U00488:S02",
+      "partial": false,
+      "object_frame": "{\"text\":\"уменьшению\",\"frame\":[{\"text\":\"также\",\"frame\":[],\"deprel\":\"advmod\",\"upos\":\"ADV\",\"head_id\":24,\"id\":23,\"stanza_lemma\":\"также\",\"feats\":\"Degree=Pos\"},{\"text\":\"перехода\",\"frame\":[{\"text\":\"кобальта\",\"frame\":[],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":25,\"id\":26,\"stanza_lemma\":\"кобальт\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing\"},{\"text\":\"шлак\",\"frame\":[{\"text\":\"конвертерный\",\"frame\":[],\"deprel\":\"amod\",\"upos\":\"ADJ\",\"head_id\":29,\"id\":28,\"stanza_lemma\":\"конвертерный\",\"feats\":\"Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":25,\"id\":29,\"stanza_lemma\":\"шлак\",\"feats\":\"Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":24,\"id\":25,\"stanza_lemma\":\"переход\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing\"}],\"deprel\":\"iobj\",\"upos\":\"NOUN\",\"head_id\":22,\"id\":24,\"stanza_lemma\":\"уменьшение\",\"feats\":\"Animacy=Inan|Case=Dat|Gender=Neut|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "ru:ограничение",
+      "label": "ограничение",
+      "kind": "word"
+    },
+    "object": {
+      "id": "decrease",
+      "label": "снижение / decrease",
+      "kind": "term"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "способствовать",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0075:B000:U00491:S01",
+    "sentence": "Повышение содержание железа сверх 3 % хотя и способствует удержанию кобальта в файлштейне при конвертировании и уменьшению металлизации, но приводит к повышению температуры плавления расплава и при охлаждении образуются более мелкие кристаллы, что ухудшает селективность флотации .",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 75,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"способствует\",\"frame\":[{\"text\":\"и\",\"frame\":[],\"deprel\":\"advmod\",\"upos\":\"PART\",\"head_id\":8,\"id\":7,\"stanza_lemma\":\"и\",\"feats\":\"\"}],\"deprel\":\"root\",\"upos\":\"VERB\",\"head_id\":8,\"id\":8,\"stanza_lemma\":\"способствовать\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act\"}",
+      "subject_inherited": false,
+      "predicate_text": "способствует",
+      "subject_text": "Повышение содержание железа QUANTITYA",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Повышение\",\"frame\":[{\"text\":\"содержание\",\"frame\":[{\"text\":\"железа\",\"frame\":[],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":2,\"id\":3,\"stanza_lemma\":\"железо\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing\"},{\"text\":\"QUANTITYA\",\"frame\":[],\"deprel\":\"nmod\",\"upos\":\"PROPN\",\"head_id\":2,\"id\":5,\"stanza_lemma\":\"QUANTITYA\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"3 %\",\"value\":\"3\",\"unit\":\"%\",\"is_range\":false,\"value_min\":3.0,\"value_max\":3.0,\"value_num\":3.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.03,\"si_value_max\":0.03,\"is_year\":false,\"canonical\":\"3 %\"}}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":1,\"id\":2,\"stanza_lemma\":\"содержание\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing\"}],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":8,\"id\":1,\"stanza_lemma\":\"повышение\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "uid": "D0004:P0075:B000:U00491:S01#0",
+      "predicate": "способствовать",
+      "inherited_from": "",
+      "object_text": "удержанию кобальта файлштейне конвертировании уменьшению металлизации",
+      "text": "Повышение содержание железа QUANTITYA способствует и удержанию кобальта файлштейне конвертировании уменьшению металлизации",
+      "object_inherited": false,
+      "lang": "ru",
+      "sentence_uid": "D0004:P0075:B000:U00491:S01",
+      "partial": false,
+      "object_frame": "{\"text\":\"удержанию\",\"frame\":[{\"text\":\"кобальта\",\"frame\":[],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":9,\"id\":10,\"stanza_lemma\":\"кобальт\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing\"},{\"text\":\"файлштейне\",\"frame\":[],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":9,\"id\":12,\"stanza_lemma\":\"файлштейн\",\"feats\":\"Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing\"},{\"text\":\"конвертировании\",\"frame\":[{\"text\":\"уменьшению\",\"frame\":[{\"text\":\"металлизации\",\"frame\":[],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":16,\"id\":17,\"stanza_lemma\":\"металлизация\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing\"}],\"deprel\":\"conj\",\"upos\":\"NOUN\",\"head_id\":14,\"id\":16,\"stanza_lemma\":\"уменьшение\",\"feats\":\"Animacy=Inan|Case=Dat|Gender=Neut|Number=Sing\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":9,\"id\":14,\"stanza_lemma\":\"конвертирование\",\"feats\":\"Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing\"}],\"deprel\":\"iobj\",\"upos\":\"NOUN\",\"head_id\":8,\"id\":9,\"stanza_lemma\":\"удержание\",\"feats\":\"Animacy=Inan|Case=Dat|Gender=Neut|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "increase",
+      "label": "рост / increase",
+      "kind": "term"
+    },
+    "object": {
+      "id": "ru:удержание",
+      "label": "удержание",
+      "kind": "word"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "способствовать",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0075:B003:U00494:S00",
+    "sentence": "Файнштейн с содержанием 50 % Ni и 30 % Cu начинает кристаллизоваться при 820 °C, при соотношении Cu:Ni = 1:1— при 930 °C. Кристаллизация заканчивается при 720 °C — температуре затвердевания тройной эвтектики, состоящей из сульфидов никеля и меди и металлического сплава.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 75,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"начинает\",\"frame\":[{\"text\":\"кристаллизоваться\",\"frame\":[{\"text\":\"QUANTITYC\",\"frame\":[],\"deprel\":\"obl\",\"upos\":\"PROPN\",\"head_id\":10,\"id\":12,\"stanza_lemma\":\"QUANTITYC\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"820 °C\",\"value\":\"820\",\"unit\":\"°C\",\"is_range\":false,\"value_min\":820.0,\"value_max\":820.0,\"value_num\":820.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"°C\",\"unit_canonical\":\"°C\",\"dimension\":\"temperature\",\"unit_known\":true,\"si_unit\":\"K\",\"si_value_min\":1093.15,\"si_value_max\":1093.15,\"is_year\":false,\"canonical\":\"820 °C\"}}],\"deprel\":\"xcomp\",\"upos\":\"VERB\",\"head_id\":9,\"id\":10,\"stanza_lemma\":\"кристаллизоваться\",\"feats\":\"Aspect=Imp|VerbForm=Inf|Voice=Mid\"}],\"deprel\":\"root\",\"upos\":\"VERB\",\"head_id\":9,\"id\":9,\"stanza_lemma\":\"начинать\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act\"}",
+      "subject_inherited": false,
+      "predicate_text": "начинает",
+      "subject_text": "Файнштейн",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Файнштейн\",\"frame\":[],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":9,\"id\":1,\"stanza_lemma\":\"файнштейн\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "predicate": "начинать",
+      "uid": "D0004:P0075:B003:U00494:S00#0",
+      "inherited_from": "",
+      "object_text": "содержанием QUANTITYA Ni QUANTITYB Cu",
+      "text": "Файнштейн начинает кристаллизоваться QUANTITYC содержанием QUANTITYA Ni QUANTITYB Cu",
+      "object_inherited": false,
+      "sentence_uid": "D0004:P0075:B003:U00494:S00",
+      "lang": "ru",
+      "partial": false,
+      "object_frame": "{\"text\":\"содержанием\",\"frame\":[{\"text\":\"QUANTITYA\",\"frame\":[{\"text\":\"Ni\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":5,\"stanza_lemma\":\"Ni\",\"feats\":\"Foreign=Yes\"},{\"text\":\"QUANTITYB\",\"frame\":[{\"text\":\"Cu\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":7,\"id\":8,\"stanza_lemma\":\"Cu\",\"feats\":\"Foreign=Yes\"}],\"deprel\":\"conj\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":7,\"stanza_lemma\":\"QUANTITYB\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"30 %\",\"value\":\"30\",\"unit\":\"%\",\"is_range\":false,\"value_min\":30.0,\"value_max\":30.0,\"value_num\":30.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.3,\"si_value_max\":0.3,\"is_year\":false,\"canonical\":\"30 %\"}}],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":3,\"id\":4,\"stanza_lemma\":\"QUANTITYA\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"50 %\",\"value\":\"50\",\"unit\":\"%\",\"is_range\":false,\"value_min\":50.0,\"value_max\":50.0,\"value_num\":50.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.5,\"si_value_max\":0.5,\"is_year\":false,\"canonical\":\"50 %\"}}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":1,\"id\":3,\"stanza_lemma\":\"содержание\",\"feats\":\"Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "ru:файнштейн",
+      "label": "файнштейн",
+      "kind": "word"
+    },
+    "object": {
+      "id": "content",
+      "label": "содержание / content",
+      "kind": "term"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "начинать",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0075:B003:U00494:S00",
+    "sentence": "Файнштейн с содержанием 50 % Ni и 30 % Cu начинает кристаллизоваться при 820 °C, при соотношении Cu:Ni = 1:1— при 930 °C. Кристаллизация заканчивается при 720 °C — температуре затвердевания тройной эвтектики, состоящей из сульфидов никеля и меди и металлического сплава.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 75,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"начинает\",\"frame\":[{\"text\":\"кристаллизоваться\",\"frame\":[{\"text\":\"QUANTITYC\",\"frame\":[],\"deprel\":\"obl\",\"upos\":\"PROPN\",\"head_id\":10,\"id\":12,\"stanza_lemma\":\"QUANTITYC\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"820 °C\",\"value\":\"820\",\"unit\":\"°C\",\"is_range\":false,\"value_min\":820.0,\"value_max\":820.0,\"value_num\":820.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"°C\",\"unit_canonical\":\"°C\",\"dimension\":\"temperature\",\"unit_known\":true,\"si_unit\":\"K\",\"si_value_min\":1093.15,\"si_value_max\":1093.15,\"is_year\":false,\"canonical\":\"820 °C\"}}],\"deprel\":\"xcomp\",\"upos\":\"VERB\",\"head_id\":9,\"id\":10,\"stanza_lemma\":\"кристаллизоваться\",\"feats\":\"Aspect=Imp|VerbForm=Inf|Voice=Mid\"}],\"deprel\":\"root\",\"upos\":\"VERB\",\"head_id\":9,\"id\":9,\"stanza_lemma\":\"начинать\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act\"}",
+      "subject_inherited": false,
+      "predicate_text": "начинает",
+      "subject_text": "Файнштейн содержанием QUANTITYA Ni QUANTITYB",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Файнштейн\",\"frame\":[{\"text\":\"содержанием\",\"frame\":[{\"text\":\"QUANTITYA\",\"frame\":[{\"text\":\"Ni\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":5,\"stanza_lemma\":\"Ni\",\"feats\":\"Foreign=Yes\"},{\"text\":\"QUANTITYB\",\"frame\":[],\"deprel\":\"conj\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":7,\"stanza_lemma\":\"QUANTITYB\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"30 %\",\"value\":\"30\",\"unit\":\"%\",\"is_range\":false,\"value_min\":30.0,\"value_max\":30.0,\"value_num\":30.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.3,\"si_value_max\":0.3,\"is_year\":false,\"canonical\":\"30 %\"}}],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":3,\"id\":4,\"stanza_lemma\":\"QUANTITYA\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"50 %\",\"value\":\"50\",\"unit\":\"%\",\"is_range\":false,\"value_min\":50.0,\"value_max\":50.0,\"value_num\":50.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.5,\"si_value_max\":0.5,\"is_year\":false,\"canonical\":\"50 %\"}}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":1,\"id\":3,\"stanza_lemma\":\"содержание\",\"feats\":\"Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing\"}],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":9,\"id\":1,\"stanza_lemma\":\"файнштейн\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "predicate": "начинать",
+      "uid": "D0004:P0075:B003:U00494:S00#1",
+      "inherited_from": "",
+      "object_text": "Cu",
+      "text": "Файнштейн содержанием QUANTITYA Ni QUANTITYB начинает кристаллизоваться QUANTITYC Cu",
+      "object_inherited": false,
+      "sentence_uid": "D0004:P0075:B003:U00494:S00",
+      "lang": "ru",
+      "partial": false,
+      "object_frame": "{\"text\":\"Cu\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":7,\"id\":8,\"stanza_lemma\":\"Cu\",\"feats\":\"Foreign=Yes\"}"
+    },
+    "subject": {
+      "id": "ru:файнштейн",
+      "label": "файнштейн",
+      "kind": "word"
+    },
+    "object": {
+      "id": "copper",
+      "label": "медь / copper",
+      "kind": "term"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "начинать",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0075:B003:U00494:S00",
+    "sentence": "Файнштейн с содержанием 50 % Ni и 30 % Cu начинает кристаллизоваться при 820 °C, при соотношении Cu:Ni = 1:1— при 930 °C. Кристаллизация заканчивается при 720 °C — температуре затвердевания тройной эвтектики, состоящей из сульфидов никеля и меди и металлического сплава.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 75,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"начинает\",\"frame\":[{\"text\":\"кристаллизоваться\",\"frame\":[{\"text\":\"QUANTITYC\",\"frame\":[],\"deprel\":\"obl\",\"upos\":\"PROPN\",\"head_id\":10,\"id\":12,\"stanza_lemma\":\"QUANTITYC\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"820 °C\",\"value\":\"820\",\"unit\":\"°C\",\"is_range\":false,\"value_min\":820.0,\"value_max\":820.0,\"value_num\":820.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"°C\",\"unit_canonical\":\"°C\",\"dimension\":\"temperature\",\"unit_known\":true,\"si_unit\":\"K\",\"si_value_min\":1093.15,\"si_value_max\":1093.15,\"is_year\":false,\"canonical\":\"820 °C\"}}],\"deprel\":\"xcomp\",\"upos\":\"VERB\",\"head_id\":9,\"id\":10,\"stanza_lemma\":\"кристаллизоваться\",\"feats\":\"Aspect=Imp|VerbForm=Inf|Voice=Mid\"}],\"deprel\":\"root\",\"upos\":\"VERB\",\"head_id\":9,\"id\":9,\"stanza_lemma\":\"начинать\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act\"}",
+      "subject_inherited": false,
+      "predicate_text": "начинает",
+      "subject_text": "Файнштейн содержанием QUANTITYA Ni QUANTITYB Cu",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Файнштейн\",\"frame\":[{\"text\":\"содержанием\",\"frame\":[{\"text\":\"QUANTITYA\",\"frame\":[{\"text\":\"Ni\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":5,\"stanza_lemma\":\"Ni\",\"feats\":\"Foreign=Yes\"},{\"text\":\"QUANTITYB\",\"frame\":[{\"text\":\"Cu\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":7,\"id\":8,\"stanza_lemma\":\"Cu\",\"feats\":\"Foreign=Yes\"}],\"deprel\":\"conj\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":7,\"stanza_lemma\":\"QUANTITYB\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"30 %\",\"value\":\"30\",\"unit\":\"%\",\"is_range\":false,\"value_min\":30.0,\"value_max\":30.0,\"value_num\":30.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.3,\"si_value_max\":0.3,\"is_year\":false,\"canonical\":\"30 %\"}}],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":3,\"id\":4,\"stanza_lemma\":\"QUANTITYA\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"50 %\",\"value\":\"50\",\"unit\":\"%\",\"is_range\":false,\"value_min\":50.0,\"value_max\":50.0,\"value_num\":50.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.5,\"si_value_max\":0.5,\"is_year\":false,\"canonical\":\"50 %\"}}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":1,\"id\":3,\"stanza_lemma\":\"содержание\",\"feats\":\"Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing\"}],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":9,\"id\":1,\"stanza_lemma\":\"файнштейн\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "predicate": "начинать",
+      "uid": "D0004:P0075:B003:U00494:S00#2",
+      "inherited_from": "",
+      "object_text": "соотношении Cu:Ni = QUANTITYD QUANTITYE",
+      "text": "Файнштейн содержанием QUANTITYA Ni QUANTITYB Cu начинает кристаллизоваться QUANTITYC соотношении Cu:Ni = QUANTITYD QUANTITYE",
+      "object_inherited": false,
+      "sentence_uid": "D0004:P0075:B003:U00494:S00",
+      "lang": "ru",
+      "partial": false,
+      "object_frame": "{\"text\":\"соотношении\",\"frame\":[{\"text\":\"Cu:Ni\",\"frame\":[{\"text\":\"=\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"SYM\",\"head_id\":16,\"id\":17,\"stanza_lemma\":\"=\",\"feats\":\"\"},{\"text\":\"QUANTITYD\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":16,\"id\":18,\"stanza_lemma\":\"QUANTITYD\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"1\",\"value\":\"1\",\"unit\":null,\"is_range\":false,\"value_min\":1.0,\"value_max\":1.0,\"value_num\":1.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":null,\"unit_canonical\":null,\"dimension\":null,\"unit_known\":null,\"si_unit\":null,\"si_value_min\":null,\"si_value_max\":null,\"is_year\":false,\"canonical\":\"1\"}},{\"text\":\"QUANTITYE\",\"frame\":[],\"deprel\":\"parataxis\",\"upos\":\"PROPN\",\"head_id\":16,\"id\":20,\"stanza_lemma\":\"QUANTITYE\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"1\",\"value\":\"1\",\"unit\":null,\"is_range\":false,\"value_min\":1.0,\"value_max\":1.0,\"value_num\":1.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":null,\"unit_canonical\":null,\"dimension\":null,\"unit_known\":null,\"si_unit\":null,\"si_value_min\":null,\"si_value_max\":null,\"is_year\":false,\"canonical\":\"1\"}}],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":15,\"id\":16,\"stanza_lemma\":\"Cu:Ni\",\"feats\":\"Foreign=Yes\"}],\"deprel\":\"obl\",\"upos\":\"NOUN\",\"head_id\":26,\"id\":15,\"stanza_lemma\":\"соотношение\",\"feats\":\"Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "ru:файнштейн",
+      "label": "файнштейн",
+      "kind": "word"
+    },
+    "object": {
+      "id": "ru:соотношение",
+      "label": "соотношение",
+      "kind": "word"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "начинать",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0075:B003:U00494:S00",
+    "sentence": "Файнштейн с содержанием 50 % Ni и 30 % Cu начинает кристаллизоваться при 820 °C, при соотношении Cu:Ni = 1:1— при 930 °C. Кристаллизация заканчивается при 720 °C — температуре затвердевания тройной эвтектики, состоящей из сульфидов никеля и меди и металлического сплава.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 75,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"кристаллизоваться\",\"frame\":[{\"text\":\"QUANTITYC\",\"frame\":[],\"deprel\":\"obl\",\"upos\":\"PROPN\",\"head_id\":10,\"id\":12,\"stanza_lemma\":\"QUANTITYC\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"820 °C\",\"value\":\"820\",\"unit\":\"°C\",\"is_range\":false,\"value_min\":820.0,\"value_max\":820.0,\"value_num\":820.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"°C\",\"unit_canonical\":\"°C\",\"dimension\":\"temperature\",\"unit_known\":true,\"si_unit\":\"K\",\"si_value_min\":1093.15,\"si_value_max\":1093.15,\"is_year\":false,\"canonical\":\"820 °C\"}}],\"deprel\":\"xcomp\",\"upos\":\"VERB\",\"head_id\":9,\"id\":10,\"stanza_lemma\":\"кристаллизоваться\",\"feats\":\"Aspect=Imp|VerbForm=Inf|Voice=Mid\"}",
+      "subject_inherited": false,
+      "predicate_text": "кристаллизоваться",
+      "subject_text": "Файнштейн",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Файнштейн\",\"frame\":[],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":9,\"id\":1,\"stanza_lemma\":\"файнштейн\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "uid": "D0004:P0075:B003:U00494:S00#3",
+      "predicate": "кристаллизоваться",
+      "inherited_from": "",
+      "object_text": "содержанием QUANTITYA Ni QUANTITYB Cu",
+      "text": "Файнштейн кристаллизоваться QUANTITYC содержанием QUANTITYA Ni QUANTITYB Cu",
+      "object_inherited": false,
+      "lang": "ru",
+      "sentence_uid": "D0004:P0075:B003:U00494:S00",
+      "partial": false,
+      "object_frame": "{\"text\":\"содержанием\",\"frame\":[{\"text\":\"QUANTITYA\",\"frame\":[{\"text\":\"Ni\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":5,\"stanza_lemma\":\"Ni\",\"feats\":\"Foreign=Yes\"},{\"text\":\"QUANTITYB\",\"frame\":[{\"text\":\"Cu\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":7,\"id\":8,\"stanza_lemma\":\"Cu\",\"feats\":\"Foreign=Yes\"}],\"deprel\":\"conj\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":7,\"stanza_lemma\":\"QUANTITYB\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"30 %\",\"value\":\"30\",\"unit\":\"%\",\"is_range\":false,\"value_min\":30.0,\"value_max\":30.0,\"value_num\":30.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.3,\"si_value_max\":0.3,\"is_year\":false,\"canonical\":\"30 %\"}}],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":3,\"id\":4,\"stanza_lemma\":\"QUANTITYA\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"50 %\",\"value\":\"50\",\"unit\":\"%\",\"is_range\":false,\"value_min\":50.0,\"value_max\":50.0,\"value_num\":50.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.5,\"si_value_max\":0.5,\"is_year\":false,\"canonical\":\"50 %\"}}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":1,\"id\":3,\"stanza_lemma\":\"содержание\",\"feats\":\"Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "ru:файнштейн",
+      "label": "файнштейн",
+      "kind": "word"
+    },
+    "object": {
+      "id": "content",
+      "label": "содержание / content",
+      "kind": "term"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "кристаллизоваться",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0075:B003:U00494:S00",
+    "sentence": "Файнштейн с содержанием 50 % Ni и 30 % Cu начинает кристаллизоваться при 820 °C, при соотношении Cu:Ni = 1:1— при 930 °C. Кристаллизация заканчивается при 720 °C — температуре затвердевания тройной эвтектики, состоящей из сульфидов никеля и меди и металлического сплава.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 75,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"кристаллизоваться\",\"frame\":[{\"text\":\"QUANTITYC\",\"frame\":[],\"deprel\":\"obl\",\"upos\":\"PROPN\",\"head_id\":10,\"id\":12,\"stanza_lemma\":\"QUANTITYC\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"820 °C\",\"value\":\"820\",\"unit\":\"°C\",\"is_range\":false,\"value_min\":820.0,\"value_max\":820.0,\"value_num\":820.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"°C\",\"unit_canonical\":\"°C\",\"dimension\":\"temperature\",\"unit_known\":true,\"si_unit\":\"K\",\"si_value_min\":1093.15,\"si_value_max\":1093.15,\"is_year\":false,\"canonical\":\"820 °C\"}}],\"deprel\":\"xcomp\",\"upos\":\"VERB\",\"head_id\":9,\"id\":10,\"stanza_lemma\":\"кристаллизоваться\",\"feats\":\"Aspect=Imp|VerbForm=Inf|Voice=Mid\"}",
+      "subject_inherited": false,
+      "predicate_text": "кристаллизоваться",
+      "subject_text": "Файнштейн содержанием QUANTITYA Ni QUANTITYB",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Файнштейн\",\"frame\":[{\"text\":\"содержанием\",\"frame\":[{\"text\":\"QUANTITYA\",\"frame\":[{\"text\":\"Ni\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":5,\"stanza_lemma\":\"Ni\",\"feats\":\"Foreign=Yes\"},{\"text\":\"QUANTITYB\",\"frame\":[],\"deprel\":\"conj\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":7,\"stanza_lemma\":\"QUANTITYB\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"30 %\",\"value\":\"30\",\"unit\":\"%\",\"is_range\":false,\"value_min\":30.0,\"value_max\":30.0,\"value_num\":30.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.3,\"si_value_max\":0.3,\"is_year\":false,\"canonical\":\"30 %\"}}],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":3,\"id\":4,\"stanza_lemma\":\"QUANTITYA\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"50 %\",\"value\":\"50\",\"unit\":\"%\",\"is_range\":false,\"value_min\":50.0,\"value_max\":50.0,\"value_num\":50.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.5,\"si_value_max\":0.5,\"is_year\":false,\"canonical\":\"50 %\"}}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":1,\"id\":3,\"stanza_lemma\":\"содержание\",\"feats\":\"Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing\"}],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":9,\"id\":1,\"stanza_lemma\":\"файнштейн\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "uid": "D0004:P0075:B003:U00494:S00#4",
+      "predicate": "кристаллизоваться",
+      "inherited_from": "",
+      "object_text": "Cu",
+      "text": "Файнштейн содержанием QUANTITYA Ni QUANTITYB кристаллизоваться QUANTITYC Cu",
+      "object_inherited": false,
+      "lang": "ru",
+      "sentence_uid": "D0004:P0075:B003:U00494:S00",
+      "partial": false,
+      "object_frame": "{\"text\":\"Cu\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":7,\"id\":8,\"stanza_lemma\":\"Cu\",\"feats\":\"Foreign=Yes\"}"
+    },
+    "subject": {
+      "id": "ru:файнштейн",
+      "label": "файнштейн",
+      "kind": "word"
+    },
+    "object": {
+      "id": "copper",
+      "label": "медь / copper",
+      "kind": "term"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "кристаллизоваться",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0075:B003:U00494:S00",
+    "sentence": "Файнштейн с содержанием 50 % Ni и 30 % Cu начинает кристаллизоваться при 820 °C, при соотношении Cu:Ni = 1:1— при 930 °C. Кристаллизация заканчивается при 720 °C — температуре затвердевания тройной эвтектики, состоящей из сульфидов никеля и меди и металлического сплава.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 75,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"кристаллизоваться\",\"frame\":[{\"text\":\"QUANTITYC\",\"frame\":[],\"deprel\":\"obl\",\"upos\":\"PROPN\",\"head_id\":10,\"id\":12,\"stanza_lemma\":\"QUANTITYC\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"820 °C\",\"value\":\"820\",\"unit\":\"°C\",\"is_range\":false,\"value_min\":820.0,\"value_max\":820.0,\"value_num\":820.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"°C\",\"unit_canonical\":\"°C\",\"dimension\":\"temperature\",\"unit_known\":true,\"si_unit\":\"K\",\"si_value_min\":1093.15,\"si_value_max\":1093.15,\"is_year\":false,\"canonical\":\"820 °C\"}}],\"deprel\":\"xcomp\",\"upos\":\"VERB\",\"head_id\":9,\"id\":10,\"stanza_lemma\":\"кристаллизоваться\",\"feats\":\"Aspect=Imp|VerbForm=Inf|Voice=Mid\"}",
+      "subject_inherited": false,
+      "predicate_text": "кристаллизоваться",
+      "subject_text": "Файнштейн содержанием QUANTITYA Ni QUANTITYB Cu",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Файнштейн\",\"frame\":[{\"text\":\"содержанием\",\"frame\":[{\"text\":\"QUANTITYA\",\"frame\":[{\"text\":\"Ni\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":5,\"stanza_lemma\":\"Ni\",\"feats\":\"Foreign=Yes\"},{\"text\":\"QUANTITYB\",\"frame\":[{\"text\":\"Cu\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":7,\"id\":8,\"stanza_lemma\":\"Cu\",\"feats\":\"Foreign=Yes\"}],\"deprel\":\"conj\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":7,\"stanza_lemma\":\"QUANTITYB\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"30 %\",\"value\":\"30\",\"unit\":\"%\",\"is_range\":false,\"value_min\":30.0,\"value_max\":30.0,\"value_num\":30.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.3,\"si_value_max\":0.3,\"is_year\":false,\"canonical\":\"30 %\"}}],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":3,\"id\":4,\"stanza_lemma\":\"QUANTITYA\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"50 %\",\"value\":\"50\",\"unit\":\"%\",\"is_range\":false,\"value_min\":50.0,\"value_max\":50.0,\"value_num\":50.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.5,\"si_value_max\":0.5,\"is_year\":false,\"canonical\":\"50 %\"}}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":1,\"id\":3,\"stanza_lemma\":\"содержание\",\"feats\":\"Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing\"}],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":9,\"id\":1,\"stanza_lemma\":\"файнштейн\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "uid": "D0004:P0075:B003:U00494:S00#5",
+      "predicate": "кристаллизоваться",
+      "inherited_from": "",
+      "object_text": "соотношении Cu:Ni = QUANTITYD QUANTITYE",
+      "text": "Файнштейн содержанием QUANTITYA Ni QUANTITYB Cu кристаллизоваться QUANTITYC соотношении Cu:Ni = QUANTITYD QUANTITYE",
+      "object_inherited": false,
+      "lang": "ru",
+      "sentence_uid": "D0004:P0075:B003:U00494:S00",
+      "partial": false,
+      "object_frame": "{\"text\":\"соотношении\",\"frame\":[{\"text\":\"Cu:Ni\",\"frame\":[{\"text\":\"=\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"SYM\",\"head_id\":16,\"id\":17,\"stanza_lemma\":\"=\",\"feats\":\"\"},{\"text\":\"QUANTITYD\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":16,\"id\":18,\"stanza_lemma\":\"QUANTITYD\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"1\",\"value\":\"1\",\"unit\":null,\"is_range\":false,\"value_min\":1.0,\"value_max\":1.0,\"value_num\":1.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":null,\"unit_canonical\":null,\"dimension\":null,\"unit_known\":null,\"si_unit\":null,\"si_value_min\":null,\"si_value_max\":null,\"is_year\":false,\"canonical\":\"1\"}},{\"text\":\"QUANTITYE\",\"frame\":[],\"deprel\":\"parataxis\",\"upos\":\"PROPN\",\"head_id\":16,\"id\":20,\"stanza_lemma\":\"QUANTITYE\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"1\",\"value\":\"1\",\"unit\":null,\"is_range\":false,\"value_min\":1.0,\"value_max\":1.0,\"value_num\":1.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":null,\"unit_canonical\":null,\"dimension\":null,\"unit_known\":null,\"si_unit\":null,\"si_value_min\":null,\"si_value_max\":null,\"is_year\":false,\"canonical\":\"1\"}}],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":15,\"id\":16,\"stanza_lemma\":\"Cu:Ni\",\"feats\":\"Foreign=Yes\"}],\"deprel\":\"obl\",\"upos\":\"NOUN\",\"head_id\":26,\"id\":15,\"stanza_lemma\":\"соотношение\",\"feats\":\"Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "ru:файнштейн",
+      "label": "файнштейн",
+      "kind": "word"
+    },
+    "object": {
+      "id": "ru:соотношение",
+      "label": "соотношение",
+      "kind": "word"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "кристаллизоваться",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0075:B003:U00494:S00",
+    "sentence": "Файнштейн с содержанием 50 % Ni и 30 % Cu начинает кристаллизоваться при 820 °C, при соотношении Cu:Ni = 1:1— при 930 °C. Кристаллизация заканчивается при 720 °C — температуре затвердевания тройной эвтектики, состоящей из сульфидов никеля и меди и металлического сплава.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 75,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"заканчивается\",\"frame\":[{\"text\":\"QUANTITYF\",\"frame\":[],\"deprel\":\"obl\",\"upos\":\"PROPN\",\"head_id\":26,\"id\":23,\"stanza_lemma\":\"QUANTITYF\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"930 °C\",\"value\":\"930\",\"unit\":\"°C\",\"is_range\":false,\"value_min\":930.0,\"value_max\":930.0,\"value_num\":930.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"°C\",\"unit_canonical\":\"°C\",\"dimension\":\"temperature\",\"unit_known\":true,\"si_unit\":\"K\",\"si_value_min\":1203.15,\"si_value_max\":1203.15,\"is_year\":false,\"canonical\":\"930 °C\"}},{\"text\":\"QUANTITYG\",\"frame\":[{\"text\":\"температуре\",\"frame\":[{\"text\":\"затвердевания\",\"frame\":[{\"text\":\"эвтектики\",\"frame\":[{\"text\":\"тройной\",\"frame\":[],\"deprel\":\"amod\",\"upos\":\"ADJ\",\"head_id\":33,\"id\":32,\"stanza_lemma\":\"тройной\",\"feats\":\"Case=Gen|Degree=Pos|Gender=Fem|Number=Sing\"},{\"text\":\"состоящей\",\"frame\":[{\"text\":\"сульфидов\",\"frame\":[{\"text\":\"никеля\",\"frame\":[{\"text\":\"меди\",\"frame\":[],\"deprel\":\"conj\",\"upos\":\"NOUN\",\"head_id\":38,\"id\":40,\"stanza_lemma\":\"медь\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing\"},{\"text\":\"сплава\",\"frame\":[{\"text\":\"металлического\",\"frame\":[],\"deprel\":\"amod\",\"upos\":\"ADJ\",\"head_id\":43,\"id\":42,\"stanza_lemma\":\"металлический\",\"feats\":\"Case=Gen|Degree=Pos|Gender=Masc|Number=Sing\"}],\"deprel\":\"conj\",\"upos\":\"NOUN\",\"head_id\":38,\"id\":43,\"stanza_lemma\":\"сплав\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":37,\"id\":38,\"stanza_lemma\":\"никель\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing\"}],\"deprel\":\"obl\",\"upos\":\"NOUN\",\"head_id\":35,\"id\":37,\"stanza_lemma\":\"сульфид\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur\"}],\"deprel\":\"acl\",\"upos\":\"VERB\",\"head_id\":33,\"id\":35,\"stanza_lemma\":\"состоять\",\"feats\":\"Aspect=Imp|Case=Gen|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":31,\"id\":33,\"stanza_lemma\":\"эвтектика\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":30,\"id\":31,\"stanza_lemma\":\"затвердевание\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing\"}],\"deprel\":\"appos\",\"upos\":\"NOUN\",\"head_id\":28,\"id\":30,\"stanza_lemma\":\"температура\",\"feats\":\"Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing\"}],\"deprel\":\"obl\",\"upos\":\"PROPN\",\"head_id\":26,\"id\":28,\"stanza_lemma\":\"QUANTITYG\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"720 °C\",\"value\":\"720\",\"unit\":\"°C\",\"is_range\":false,\"value_min\":720.0,\"value_max\":720.0,\"value_num\":720.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"°C\",\"unit_canonical\":\"°C\",\"dimension\":\"temperature\",\"unit_known\":true,\"si_unit\":\"K\",\"si_value_min\":993.15,\"si_value_max\":993.15,\"is_year\":false,\"canonical\":\"720 °C\"}}],\"deprel\":\"conj\",\"upos\":\"VERB\",\"head_id\":9,\"id\":26,\"stanza_lemma\":\"заканчиваться\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid\"}",
+      "subject_inherited": false,
+      "predicate_text": "заканчивается",
+      "subject_text": "Кристаллизация",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Кристаллизация\",\"frame\":[],\"deprel\":\"nsubj\",\"upos\":\"PROPN\",\"head_id\":26,\"id\":25,\"stanza_lemma\":\"Кристаллизация\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "predicate": "заканчиваться",
+      "uid": "D0004:P0075:B003:U00494:S00#6",
+      "inherited_from": "",
+      "object_text": "соотношении Cu:Ni = QUANTITYD QUANTITYE",
+      "text": "Кристаллизация заканчивается QUANTITYF QUANTITYG температуре затвердевания эвтектики тройной состоящей сульфидов никеля меди сплава металлического соотношении Cu:Ni = QUANTITYD QUANTITYE",
+      "object_inherited": false,
+      "sentence_uid": "D0004:P0075:B003:U00494:S00",
+      "lang": "ru",
+      "partial": false,
+      "object_frame": "{\"text\":\"соотношении\",\"frame\":[{\"text\":\"Cu:Ni\",\"frame\":[{\"text\":\"=\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"SYM\",\"head_id\":16,\"id\":17,\"stanza_lemma\":\"=\",\"feats\":\"\"},{\"text\":\"QUANTITYD\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":16,\"id\":18,\"stanza_lemma\":\"QUANTITYD\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"1\",\"value\":\"1\",\"unit\":null,\"is_range\":false,\"value_min\":1.0,\"value_max\":1.0,\"value_num\":1.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":null,\"unit_canonical\":null,\"dimension\":null,\"unit_known\":null,\"si_unit\":null,\"si_value_min\":null,\"si_value_max\":null,\"is_year\":false,\"canonical\":\"1\"}},{\"text\":\"QUANTITYE\",\"frame\":[],\"deprel\":\"parataxis\",\"upos\":\"PROPN\",\"head_id\":16,\"id\":20,\"stanza_lemma\":\"QUANTITYE\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"1\",\"value\":\"1\",\"unit\":null,\"is_range\":false,\"value_min\":1.0,\"value_max\":1.0,\"value_num\":1.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":null,\"unit_canonical\":null,\"dimension\":null,\"unit_known\":null,\"si_unit\":null,\"si_value_min\":null,\"si_value_max\":null,\"is_year\":false,\"canonical\":\"1\"}}],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":15,\"id\":16,\"stanza_lemma\":\"Cu:Ni\",\"feats\":\"Foreign=Yes\"}],\"deprel\":\"obl\",\"upos\":\"NOUN\",\"head_id\":26,\"id\":15,\"stanza_lemma\":\"соотношение\",\"feats\":\"Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "ru:кристаллизация",
+      "label": "кристаллизация",
+      "kind": "word"
+    },
+    "object": {
+      "id": "ru:соотношение",
+      "label": "соотношение",
+      "kind": "word"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "заканчиваться",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0075:B003:U00494:S00",
+    "sentence": "Файнштейн с содержанием 50 % Ni и 30 % Cu начинает кристаллизоваться при 820 °C, при соотношении Cu:Ni = 1:1— при 930 °C. Кристаллизация заканчивается при 720 °C — температуре затвердевания тройной эвтектики, состоящей из сульфидов никеля и меди и металлического сплава.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 75,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"заканчивается\",\"frame\":[{\"text\":\"соотношении\",\"frame\":[{\"text\":\"Cu:Ni\",\"frame\":[{\"text\":\"=\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"SYM\",\"head_id\":16,\"id\":17,\"stanza_lemma\":\"=\",\"feats\":\"\"},{\"text\":\"QUANTITYD\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":16,\"id\":18,\"stanza_lemma\":\"QUANTITYD\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"1\",\"value\":\"1\",\"unit\":null,\"is_range\":false,\"value_min\":1.0,\"value_max\":1.0,\"value_num\":1.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":null,\"unit_canonical\":null,\"dimension\":null,\"unit_known\":null,\"si_unit\":null,\"si_value_min\":null,\"si_value_max\":null,\"is_year\":false,\"canonical\":\"1\"}},{\"text\":\"QUANTITYE\",\"frame\":[],\"deprel\":\"parataxis\",\"upos\":\"PROPN\",\"head_id\":16,\"id\":20,\"stanza_lemma\":\"QUANTITYE\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"1\",\"value\":\"1\",\"unit\":null,\"is_range\":false,\"value_min\":1.0,\"value_max\":1.0,\"value_num\":1.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":null,\"unit_canonical\":null,\"dimension\":null,\"unit_known\":null,\"si_unit\":null,\"si_value_min\":null,\"si_value_max\":null,\"is_year\":false,\"canonical\":\"1\"}}],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":15,\"id\":16,\"stanza_lemma\":\"Cu:Ni\",\"feats\":\"Foreign=Yes\"}],\"deprel\":\"obl\",\"upos\":\"NOUN\",\"head_id\":26,\"id\":15,\"stanza_lemma\":\"соотношение\",\"feats\":\"Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing\"},{\"text\":\"QUANTITYF\",\"frame\":[],\"deprel\":\"obl\",\"upos\":\"PROPN\",\"head_id\":26,\"id\":23,\"stanza_lemma\":\"QUANTITYF\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"930 °C\",\"value\":\"930\",\"unit\":\"°C\",\"is_range\":false,\"value_min\":930.0,\"value_max\":930.0,\"value_num\":930.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"°C\",\"unit_canonical\":\"°C\",\"dimension\":\"temperature\",\"unit_known\":true,\"si_unit\":\"K\",\"si_value_min\":1203.15,\"si_value_max\":1203.15,\"is_year\":false,\"canonical\":\"930 °C\"}},{\"text\":\"QUANTITYG\",\"frame\":[],\"deprel\":\"obl\",\"upos\":\"PROPN\",\"head_id\":26,\"id\":28,\"stanza_lemma\":\"QUANTITYG\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"720 °C\",\"value\":\"720\",\"unit\":\"°C\",\"is_range\":false,\"value_min\":720.0,\"value_max\":720.0,\"value_num\":720.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"°C\",\"unit_canonical\":\"°C\",\"dimension\":\"temperature\",\"unit_known\":true,\"si_unit\":\"K\",\"si_value_min\":993.15,\"si_value_max\":993.15,\"is_year\":false,\"canonical\":\"720 °C\"}}],\"deprel\":\"conj\",\"upos\":\"VERB\",\"head_id\":9,\"id\":26,\"stanza_lemma\":\"заканчиваться\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid\"}",
+      "subject_inherited": false,
+      "predicate_text": "заканчивается",
+      "subject_text": "Кристаллизация",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Кристаллизация\",\"frame\":[],\"deprel\":\"nsubj\",\"upos\":\"PROPN\",\"head_id\":26,\"id\":25,\"stanza_lemma\":\"Кристаллизация\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "predicate": "заканчиваться",
+      "uid": "D0004:P0075:B003:U00494:S00#7",
+      "inherited_from": "",
+      "object_text": "температуре затвердевания эвтектики тройной состоящей сульфидов никеля меди сплава металлического",
+      "text": "Кристаллизация заканчивается соотношении Cu:Ni = QUANTITYD QUANTITYE QUANTITYF QUANTITYG температуре затвердевания эвтектики тройной состоящей сульфидов никеля меди сплава металлического",
+      "object_inherited": false,
+      "sentence_uid": "D0004:P0075:B003:U00494:S00",
+      "lang": "ru",
+      "partial": false,
+      "object_frame": "{\"text\":\"температуре\",\"frame\":[{\"text\":\"затвердевания\",\"frame\":[{\"text\":\"эвтектики\",\"frame\":[{\"text\":\"тройной\",\"frame\":[],\"deprel\":\"amod\",\"upos\":\"ADJ\",\"head_id\":33,\"id\":32,\"stanza_lemma\":\"тройной\",\"feats\":\"Case=Gen|Degree=Pos|Gender=Fem|Number=Sing\"},{\"text\":\"состоящей\",\"frame\":[{\"text\":\"сульфидов\",\"frame\":[{\"text\":\"никеля\",\"frame\":[{\"text\":\"меди\",\"frame\":[],\"deprel\":\"conj\",\"upos\":\"NOUN\",\"head_id\":38,\"id\":40,\"stanza_lemma\":\"медь\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing\"},{\"text\":\"сплава\",\"frame\":[{\"text\":\"металлического\",\"frame\":[],\"deprel\":\"amod\",\"upos\":\"ADJ\",\"head_id\":43,\"id\":42,\"stanza_lemma\":\"металлический\",\"feats\":\"Case=Gen|Degree=Pos|Gender=Masc|Number=Sing\"}],\"deprel\":\"conj\",\"upos\":\"NOUN\",\"head_id\":38,\"id\":43,\"stanza_lemma\":\"сплав\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":37,\"id\":38,\"stanza_lemma\":\"никель\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing\"}],\"deprel\":\"obl\",\"upos\":\"NOUN\",\"head_id\":35,\"id\":37,\"stanza_lemma\":\"сульфид\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur\"}],\"deprel\":\"acl\",\"upos\":\"VERB\",\"head_id\":33,\"id\":35,\"stanza_lemma\":\"состоять\",\"feats\":\"Aspect=Imp|Case=Gen|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":31,\"id\":33,\"stanza_lemma\":\"эвтектика\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":30,\"id\":31,\"stanza_lemma\":\"затвердевание\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing\"}],\"deprel\":\"appos\",\"upos\":\"NOUN\",\"head_id\":28,\"id\":30,\"stanza_lemma\":\"температура\",\"feats\":\"Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "ru:кристаллизация",
+      "label": "кристаллизация",
+      "kind": "word"
+    },
+    "object": {
+      "id": "temperature",
+      "label": "температура / temperature",
+      "kind": "term"
+    },
+    "graph_relations": [
+      {
+        "count": 3,
+        "predicate": "заканчиваться",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0075:B004:U00495:S00",
+    "sentence": "Порядок кристаллизации файлштейна с малой степенью металлизации при соотношении Cu:Ni = (0.8–1.2):1 и 2–4 % Fe следующий: при температуре 950–750 °C кристаллизуется сульфид меди; первичные зерна сульфида меди при охлаждении со скоростью 30–40 °C/ч образуют хорошо ограниченные кристаллы и вскрытие их при измельчении не представляет трудности.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 75,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"образуют\",\"frame\":[{\"text\":\"охлаждении\",\"frame\":[{\"text\":\"скоростью\",\"frame\":[{\"text\":\"QUANTITYE/ч\",\"frame\":[],\"deprel\":\"nmod\",\"upos\":\"PROPN\",\"head_id\":36,\"id\":37,\"stanza_lemma\":\"QUANTITYE/ч\",\"feats\":\"Foreign=Yes\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":34,\"id\":36,\"stanza_lemma\":\"скорость\",\"feats\":\"Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing\"}],\"deprel\":\"obl\",\"upos\":\"NOUN\",\"head_id\":38,\"id\":34,\"stanza_lemma\":\"охлаждение\",\"feats\":\"Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing\"}],\"deprel\":\"conj\",\"upos\":\"VERB\",\"head_id\":25,\"id\":38,\"stanza_lemma\":\"образовывать\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act\"}",
+      "subject_inherited": false,
+      "predicate_text": "образуют",
+      "subject_text": "зерна первичные сульфида меди",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"зерна\",\"frame\":[{\"text\":\"первичные\",\"frame\":[],\"deprel\":\"amod\",\"upos\":\"ADJ\",\"head_id\":30,\"id\":29,\"stanza_lemma\":\"первичный\",\"feats\":\"Case=Nom|Degree=Pos|Number=Plur\"},{\"text\":\"сульфида\",\"frame\":[{\"text\":\"меди\",\"frame\":[],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":31,\"id\":32,\"stanza_lemma\":\"медь\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":30,\"id\":31,\"stanza_lemma\":\"сульфида\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing\"}],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":38,\"id\":30,\"stanza_lemma\":\"зерно\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "predicate": "образовывать",
+      "uid": "D0004:P0075:B004:U00495:S00#1",
+      "inherited_from": "",
+      "object_text": "кристаллы ограниченные хорошо",
+      "text": "зерна первичные сульфида меди образуют охлаждении скоростью QUANTITYE/ч кристаллы ограниченные хорошо",
+      "object_inherited": false,
+      "sentence_uid": "D0004:P0075:B004:U00495:S00",
+      "lang": "ru",
+      "partial": false,
+      "object_frame": "{\"text\":\"кристаллы\",\"frame\":[{\"text\":\"ограниченные\",\"frame\":[{\"text\":\"хорошо\",\"frame\":[],\"deprel\":\"advmod\",\"upos\":\"ADV\",\"head_id\":40,\"id\":39,\"stanza_lemma\":\"хорошо\",\"feats\":\"Degree=Pos\"}],\"deprel\":\"acl\",\"upos\":\"VERB\",\"head_id\":41,\"id\":40,\"stanza_lemma\":\"ограничить\",\"feats\":\"Animacy=Inan|Aspect=Perf|Case=Acc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass\"}],\"deprel\":\"obj\",\"upos\":\"NOUN\",\"head_id\":38,\"id\":41,\"stanza_lemma\":\"кристалл\",\"feats\":\"Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur\"}"
+    },
+    "subject": {
+      "id": "particle",
+      "label": "частица / particle",
+      "kind": "term"
+    },
+    "object": {
+      "id": "crystal",
+      "label": "кристалл / crystal",
+      "kind": "term"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "образовывать",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0075:B004:U00495:S00",
+    "sentence": "Порядок кристаллизации файлштейна с малой степенью металлизации при соотношении Cu:Ni = (0.8–1.2):1 и 2–4 % Fe следующий: при температуре 950–750 °C кристаллизуется сульфид меди; первичные зерна сульфида меди при охлаждении со скоростью 30–40 °C/ч образуют хорошо ограниченные кристаллы и вскрытие их при измельчении не представляет трудности.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 75,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"не представляет\",\"frame\":[{\"text\":\"измельчении\",\"frame\":[],\"deprel\":\"obl\",\"upos\":\"NOUN\",\"head_id\":48,\"id\":46,\"stanza_lemma\":\"измельчение\",\"feats\":\"Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing\"}],\"deprel\":\"conj\",\"upos\":\"VERB\",\"head_id\":25,\"id\":48,\"stanza_lemma\":\"представлять\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act\"}",
+      "subject_inherited": false,
+      "predicate_text": "не представляет",
+      "subject_text": "вскрытие их",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"вскрытие\",\"frame\":[{\"text\":\"их\",\"frame\":[],\"deprel\":\"det\",\"upos\":\"DET\",\"head_id\":43,\"id\":44,\"stanza_lemma\":\"их\",\"feats\":\"Poss=Yes|PronType=Prs\",\"coref\":{\"word_id\":44,\"mention\":\"их\",\"kind\":\"pronoun\",\"antecedent\":\"вскрытие\",\"antecedent_lemma\":\"вскрытие\",\"antecedent_sentence_index\":0,\"antecedent_word_id\":43}}],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":48,\"id\":43,\"stanza_lemma\":\"вскрытие\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "predicate": "представлять",
+      "uid": "D0004:P0075:B004:U00495:S00#2",
+      "inherited_from": "",
+      "object_text": "трудности",
+      "text": "вскрытие их не представляет измельчении трудности",
+      "object_inherited": false,
+      "sentence_uid": "D0004:P0075:B004:U00495:S00",
+      "lang": "ru",
+      "partial": false,
+      "object_frame": "{\"text\":\"трудности\",\"frame\":[],\"deprel\":\"obj\",\"upos\":\"NOUN\",\"head_id\":48,\"id\":49,\"stanza_lemma\":\"трудность\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "ru:вскрытие",
+      "label": "вскрытие",
+      "kind": "word"
+    },
+    "object": {
+      "id": "ru:трудность",
+      "label": "трудность",
+      "kind": "word"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "представлять",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0083:B002:U00539:S00",
+    "sentence": "Присутствие углерода существенно снижает температуру плавления сплавов.",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 83,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"снижает\",\"frame\":[{\"text\":\"существенно\",\"frame\":[],\"deprel\":\"advmod\",\"upos\":\"ADV\",\"head_id\":4,\"id\":3,\"stanza_lemma\":\"существенно\",\"feats\":\"Degree=Pos\"}],\"deprel\":\"root\",\"upos\":\"VERB\",\"head_id\":4,\"id\":4,\"stanza_lemma\":\"снижать\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act\"}",
+      "subject_inherited": false,
+      "predicate_text": "снижает",
+      "subject_text": "Присутствие углерода",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Присутствие\",\"frame\":[{\"text\":\"углерода\",\"frame\":[],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":1,\"id\":2,\"stanza_lemma\":\"углерод\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing\"}],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":4,\"id\":1,\"stanza_lemma\":\"присутствие\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "predicate": "снижать",
+      "uid": "D0004:P0083:B002:U00539:S00#0",
+      "inherited_from": "",
+      "object_text": "температуру плавления сплавов",
+      "text": "Присутствие углерода снижает существенно температуру плавления сплавов",
+      "object_inherited": false,
+      "sentence_uid": "D0004:P0083:B002:U00539:S00",
+      "lang": "ru",
+      "partial": false,
+      "object_frame": "{\"text\":\"температуру\",\"frame\":[{\"text\":\"плавления\",\"frame\":[{\"text\":\"сплавов\",\"frame\":[],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":6,\"id\":7,\"stanza_lemma\":\"сплав\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur\"}],\"deprel\":\"nmod\",\"upos\":\"NOUN\",\"head_id\":5,\"id\":6,\"stanza_lemma\":\"плавление\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing\"}],\"deprel\":\"obj\",\"upos\":\"NOUN\",\"head_id\":4,\"id\":5,\"stanza_lemma\":\"температура\",\"feats\":\"Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "ru:присутствие",
+      "label": "присутствие",
+      "kind": "word"
+    },
+    "object": {
+      "id": "temperature",
+      "label": "температура / temperature",
+      "kind": "term"
+    },
+    "graph_relations": [
+      {
+        "count": 5,
+        "predicate": "снижать",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0085:B001:U00552:S00",
+    "sentence": "Сплавы Cu—Co с 20 % Ni представляют однородную жидкость, но при температурах ниже затвердевания распадаются на два твердых раствора .",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 85,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"представляют\",\"frame\":[],\"deprel\":\"root\",\"upos\":\"VERB\",\"head_id\":6,\"id\":6,\"stanza_lemma\":\"представлять\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act\"}",
+      "subject_inherited": false,
+      "predicate_text": "представляют",
+      "subject_text": "Сплавы Cu—Co QUANTITYA Ni",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Сплавы\",\"frame\":[{\"text\":\"Cu—Co\",\"frame\":[],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":1,\"id\":2,\"stanza_lemma\":\"Cu—Co\",\"feats\":\"Foreign=Yes\"},{\"text\":\"QUANTITYA\",\"frame\":[{\"text\":\"Ni\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":5,\"stanza_lemma\":\"Ni\",\"feats\":\"Foreign=Yes\"}],\"deprel\":\"nmod\",\"upos\":\"PROPN\",\"head_id\":1,\"id\":4,\"stanza_lemma\":\"QUANTITYA\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"20 %\",\"value\":\"20\",\"unit\":\"%\",\"is_range\":false,\"value_min\":20.0,\"value_max\":20.0,\"value_num\":20.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.2,\"si_value_max\":0.2,\"is_year\":false,\"canonical\":\"20 %\"}}],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":6,\"id\":1,\"stanza_lemma\":\"сплав\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "predicate": "представлять",
+      "uid": "D0004:P0085:B001:U00552:S00#0",
+      "inherited_from": "",
+      "object_text": "жидкость однородную",
+      "text": "Сплавы Cu—Co QUANTITYA Ni представляют жидкость однородную",
+      "object_inherited": false,
+      "sentence_uid": "D0004:P0085:B001:U00552:S00",
+      "lang": "ru",
+      "partial": false,
+      "object_frame": "{\"text\":\"жидкость\",\"frame\":[{\"text\":\"однородную\",\"frame\":[],\"deprel\":\"amod\",\"upos\":\"ADJ\",\"head_id\":8,\"id\":7,\"stanza_lemma\":\"однородный\",\"feats\":\"Case=Acc|Degree=Pos|Gender=Fem|Number=Sing\"}],\"deprel\":\"obj\",\"upos\":\"NOUN\",\"head_id\":6,\"id\":8,\"stanza_lemma\":\"жидкость\",\"feats\":\"Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "alloy",
+      "label": "сплав / alloy",
+      "kind": "term"
+    },
+    "object": {
+      "id": "ru:жидкость",
+      "label": "жидкость",
+      "kind": "word"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "представлять",
+        "origin": "text"
+      }
+    ]
+  },
+  {
+    "sentence_uid": "D0004:P0085:B001:U00552:S00",
+    "sentence": "Сплавы Cu—Co с 20 % Ni представляют однородную жидкость, но при температурах ниже затвердевания распадаются на два твердых раствора .",
+    "document_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+    "page": 85,
+    "statement": {
+      "table_caption": "",
+      "predicate_frame": "{\"text\":\"распадаются\",\"frame\":[{\"text\":\"температурах\",\"frame\":[{\"text\":\"ниже\",\"frame\":[{\"text\":\"затвердевания\",\"frame\":[],\"deprel\":\"obl\",\"upos\":\"NOUN\",\"head_id\":13,\"id\":14,\"stanza_lemma\":\"затвердевание\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing\"}],\"deprel\":\"advmod\",\"upos\":\"ADV\",\"head_id\":12,\"id\":13,\"stanza_lemma\":\"низко\",\"feats\":\"Degree=Cmp\"}],\"deprel\":\"obl\",\"upos\":\"NOUN\",\"head_id\":15,\"id\":12,\"stanza_lemma\":\"температура\",\"feats\":\"Animacy=Inan|Case=Loc|Gender=Fem|Number=Plur\"}],\"deprel\":\"conj\",\"upos\":\"VERB\",\"head_id\":6,\"id\":15,\"stanza_lemma\":\"распадаться\",\"feats\":\"Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid\"}",
+      "subject_inherited": false,
+      "predicate_text": "распадаются",
+      "subject_text": "Сплавы Cu—Co QUANTITYA Ni",
+      "table_text": "",
+      "subject_frame": "{\"text\":\"Сплавы\",\"frame\":[{\"text\":\"Cu—Co\",\"frame\":[],\"deprel\":\"appos\",\"upos\":\"PROPN\",\"head_id\":1,\"id\":2,\"stanza_lemma\":\"Cu—Co\",\"feats\":\"Foreign=Yes\"},{\"text\":\"QUANTITYA\",\"frame\":[{\"text\":\"Ni\",\"frame\":[],\"deprel\":\"flat:foreign\",\"upos\":\"PROPN\",\"head_id\":4,\"id\":5,\"stanza_lemma\":\"Ni\",\"feats\":\"Foreign=Yes\"}],\"deprel\":\"nmod\",\"upos\":\"PROPN\",\"head_id\":1,\"id\":4,\"stanza_lemma\":\"QUANTITYA\",\"feats\":\"Foreign=Yes\",\"mask\":{\"kind\":\"quantity\",\"surface\":\"20 %\",\"value\":\"20\",\"unit\":\"%\",\"is_range\":false,\"value_min\":20.0,\"value_max\":20.0,\"value_num\":20.0,\"comparator\":null,\"multiplier\":1.0,\"unit_raw\":\"%\",\"unit_canonical\":\"%\",\"dimension\":\"fraction\",\"unit_known\":true,\"si_unit\":\"1\",\"si_value_min\":0.2,\"si_value_max\":0.2,\"is_year\":false,\"canonical\":\"20 %\"}}],\"deprel\":\"nsubj\",\"upos\":\"NOUN\",\"head_id\":6,\"id\":1,\"stanza_lemma\":\"сплав\",\"feats\":\"Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur\"}",
+      "doc_id": "Cu-Co сырье__Кобальт. В 2 т. Том 1 Исторический очерк. Сырьевые источники кобальта. Пирометаллургия _4343b26a",
+      "predicate": "распадаться",
+      "uid": "D0004:P0085:B001:U00552:S00#1",
+      "inherited_from": "",
+      "object_text": "раствора два твердых",
+      "text": "Сплавы Cu—Co QUANTITYA Ni распадаются температурах ниже затвердевания раствора два твердых",
+      "object_inherited": false,
+      "sentence_uid": "D0004:P0085:B001:U00552:S00",
+      "lang": "ru",
+      "partial": false,
+      "object_frame": "{\"text\":\"раствора\",\"frame\":[{\"text\":\"два\",\"frame\":[],\"deprel\":\"nummod\",\"upos\":\"NUM\",\"head_id\":19,\"id\":17,\"stanza_lemma\":\"два\",\"feats\":\"Animacy=Inan|Case=Acc|Gender=Masc|NumType=Card\"},{\"text\":\"твердых\",\"frame\":[],\"deprel\":\"amod\",\"upos\":\"ADJ\",\"head_id\":19,\"id\":18,\"stanza_lemma\":\"твердый\",\"feats\":\"Case=Gen|Degree=Pos|Number=Plur\"}],\"deprel\":\"obl\",\"upos\":\"NOUN\",\"head_id\":15,\"id\":19,\"stanza_lemma\":\"раствор\",\"feats\":\"Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing\"}"
+    },
+    "subject": {
+      "id": "alloy",
+      "label": "сплав / alloy",
+      "kind": "term"
+    },
+    "object": {
+      "id": "solution",
+      "label": "раствор / solution",
+      "kind": "term"
+    },
+    "graph_relations": [
+      {
+        "count": 2,
+        "predicate": "распадаться",
+        "origin": "text"
+      }
+    ]
+  }
+]

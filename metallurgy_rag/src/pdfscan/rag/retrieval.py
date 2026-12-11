@@ -34,6 +34,8 @@ class QueryProfile:
     channel_counts: dict | None = None
     dense_models: dict | None = None
     reranker_settings: dict | None = None
+    graph_settings: dict | None = None
+    candidate_selection: dict | None = None
 
 
 @dataclass(frozen=True)
@@ -138,10 +140,65 @@ def fuse_rankings(rankings, rrf_k=60):
     return sorted(merged.values(), key=lambda hit: -hit['score'])
 
 
+def select_candidate_pool(rankings, budget, *, protected_channels=()):
+    """Deduplicate before budgeting, optionally retaining a whole first-stage pool.
+
+    Extra dense lists may vote in RRF, but cannot evict protected GNN hits.
+    Protection ends before the common relevance reranker/gate. The budget does
+    not grow; an impossible reservation is an explicit configuration error.
+    """
+    if not isinstance(budget, int) or isinstance(budget, bool) or budget < 1:
+        raise ValueError('Candidate budget must be a positive integer')
+    protected_channels = set(protected_channels)
+    unknown = protected_channels - rankings.keys()
+    if unknown:
+        raise ValueError('Unknown protected channels: ' + ', '.join(sorted(unknown)))
+    fused = fuse_rankings(rankings)
+    best = {}
+    duplicates = []
+    def protected(hit):
+        return bool(protected_channels.intersection(hit['retrieval_channels']))
+    def identity(hit):
+        return hit.get('unit_id') or hit.get('chunk_id')
+    for hit in fused:
+        key = _group_key(hit)
+        if not key:
+            continue
+        previous = best.get(key)
+        if previous is None:
+            best[key] = hit
+        elif protected(hit) and not protected(previous):
+            duplicates.append(identity(previous))
+            best[key] = hit
+        else:
+            duplicates.append(identity(hit))
+    dedup = sorted(best.values(), key=lambda hit: -hit['score'])
+    reserved = [hit for hit in dedup if protected(hit)]
+    if len(reserved) > budget:
+        raise ValueError('Protected candidate pool exceeds the shared budget')
+    selected = {_group_key(hit) for hit in reserved}
+    for hit in dedup:
+        if len(selected) >= budget:
+            break
+        selected.add(_group_key(hit))
+    pool = [hit for hit in dedup if _group_key(hit) in selected]
+    trace = dict(policy='preserve_channels' if protected_channels else 'rrf', budget=budget,
+        protected_channels=sorted(protected_channels), protected_count=len(reserved),
+        rrf_order=[dict(unit_id=identity(hit), score=hit['score'],
+                        channels=hit['retrieval_channels']) for hit in fused],
+        parent_dedup_removed_ids=duplicates,
+        budget_removed_ids=[identity(hit) for hit in dedup if _group_key(hit) not in selected],
+        retained_channel_counts={channel: sum(channel in hit['retrieval_channels'] for hit in pool)
+                                 for channel in rankings})
+    return pool, trace
+
+
 def retrieve(query: str, *, k=8, candidates=40, url=qdrant_index.DEFAULT_URL,
              collection=qdrant_index.DEFAULT_COLLECTION, model_names=None,
              client=None, relevance_threshold=DEFAULT_RELEVANCE_THRESHOLD,
-             reranker=None, methods=None) -> tuple[QueryProfile, list[Evidence]]:
+             reranker=None, methods=None, graph_backend='heuristic',
+             learned_graph_config=None, subgraph_config=None,
+             dual_gnn_config=None, query_subgraph_config=None) -> tuple[QueryProfile, list[Evidence]]:
     """Hybrid RRF → parent-child dedup → reranker → relevance gate → Evidence.
 
     Запрос приводится к той же нотации, что и корпус (LaTeX/кириллические
@@ -151,6 +208,32 @@ def retrieve(query: str, *, k=8, candidates=40, url=qdrant_index.DEFAULT_URL,
     search_query = normalize_query(query)
     profile = route_query(search_query)
     methods = normalize_methods(methods)
+    if graph_backend not in ('heuristic', 'learned', 'subgraph', 'dual_gnn', 'query_subgraph'):
+        raise ValueError('Graph backend must be heuristic, learned, subgraph, dual_gnn or query_subgraph')
+    if graph_backend != 'heuristic' and 'graph' not in methods:
+        raise ValueError('Non-default graph backend requires methods including graph')
+    if learned_graph_config is not None and (graph_backend != 'learned' or 'graph' not in methods):
+        raise ValueError('learned_graph_config requires the learned graph channel')
+    if subgraph_config is not None and (graph_backend != 'subgraph' or 'graph' not in methods):
+        raise ValueError('subgraph_config requires the subgraph graph channel')
+    if graph_backend == 'subgraph' and not subgraph_config:
+        raise ValueError('subgraph_config is required for subgraph retrieval')
+    if dual_gnn_config is not None and (graph_backend != 'dual_gnn' or 'graph' not in methods):
+        raise ValueError('dual_gnn_config requires the dual_gnn graph channel')
+    if graph_backend == 'dual_gnn' and not dual_gnn_config:
+        raise ValueError('dual_gnn_config is required for dual_gnn retrieval')
+    if query_subgraph_config is not None and (graph_backend != 'query_subgraph' or 'graph' not in methods):
+        raise ValueError('query_subgraph_config requires the query_subgraph graph channel')
+    if graph_backend == 'query_subgraph' and not query_subgraph_config:
+        raise ValueError('query_subgraph_config is required for query_subgraph retrieval')
+    # This backend is a broad first filter: keep both complete pools for the reranker.
+    if graph_backend == 'query_subgraph':
+        pool=query_subgraph_config.get('pool',128)
+        if not isinstance(pool,int) or isinstance(pool,bool) or pool<1:
+            raise ValueError('query_subgraph pool must be a positive integer')
+        if query_subgraph_config.get('fusion_policy', 'preserve_gnn') not in ('preserve_gnn', 'rrf'):
+            raise ValueError('query_subgraph fusion_policy must be preserve_gnn or rrf')
+        candidates=max(candidates,2*pool)
     kinds = profile.vector_kinds if 'vector' in methods else ()
     profile = replace(profile, vector_kinds=kinds, methods=methods,
                       channels=(*kinds, *(('bm25',) if 'bm25' in methods else ()),
@@ -167,16 +250,33 @@ def retrieve(query: str, *, k=8, candidates=40, url=qdrant_index.DEFAULT_URL,
         if isinstance(rankings, list):
             rankings = {'qdrant': rankings}
     if 'graph' in methods:
-        rankings['graph'] = graph.search(search_query, candidates=max(candidates, k * 4))
+        kwargs = ({'backend': graph_backend, 'learned_config': learned_graph_config}
+                  if graph_backend == 'learned' else {})
+        if graph_backend == 'subgraph':
+            kwargs = {'backend': 'subgraph', 'subgraph_config': subgraph_config}
+        if graph_backend == 'dual_gnn':
+            kwargs = {'backend': 'dual_gnn', 'dual_gnn_config': dual_gnn_config}
+        if graph_backend == 'query_subgraph':
+            kwargs = {'backend': 'query_subgraph', 'query_subgraph_config': query_subgraph_config}
+        rankings['graph'] = graph.search(search_query, candidates=max(candidates, k * 4), **kwargs)
+        profile = replace(profile, graph_settings={
+            'backend': graph_backend,
+            'execution_mode': {'learned': 'offline_snapshot', 'subgraph': 'offline_subgraph_index',
+                               'dual_gnn': 'offline_dual_gnn_index',
+                               'query_subgraph': ('offline_full_question_subgraph_index'
+                                    if query_subgraph_config and query_subgraph_config.get('index_manifest')
+                                    else 'offline_question_subgraph_index'),
+                               'heuristic': 'neo4j'}[graph_backend],
+            'checkpoint': (query_subgraph_config.get('index_manifest') or query_subgraph_config.get('checkpoint', 'paired_gat-0.pt')
+                           if query_subgraph_config else dual_gnn_config.get('checkpoint', 'dual_gat-0.pt')
+                           if dual_gnn_config else str(learned_graph_config.get('checkpoint'))
+                           if learned_graph_config else None)})
     profile = replace(profile, channel_counts={name: len(items) for name, items in rankings.items()})
-    hits = fuse_rankings(rankings)
-    best = {}
-    for hit in hits:
-        key = _group_key(hit)
-        if key and (key not in best or hit.get('score', 0) > best[key].get('score', 0)):
-            best[key] = hit
-    candidates_after_dedup = sorted(
-        best.values(), key=lambda item: item.get('score', 0), reverse=True)[:max(candidates, k * 4)]
+    protected = ('graph',) if (graph_backend == 'query_subgraph' and
+        query_subgraph_config.get('fusion_policy', 'preserve_gnn') == 'preserve_gnn') else ()
+    candidates_after_dedup, selection = select_candidate_pool(
+        rankings, max(candidates, k * 4), protected_channels=protected)
+    profile = replace(profile, candidate_selection=selection)
     parent_ids = [item['parent_chunk_id'] for item in candidates_after_dedup
                   if item.get('parent_chunk_id')]
     parents = (qdrant_index.retrieve_units(parent_ids, url=url, collection=collection, client=client)

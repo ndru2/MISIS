@@ -149,7 +149,8 @@ def generate_llm_only_answer(question: str, llm: ChatLLM, *,
 def answer_question(question: str, llm: ChatLLM, *, k=6,
                     retrieval_kwargs=None, judge: LLMJudge | None = None,
                     coverage_threshold: float = DEFAULT_COVERAGE_THRESHOLD,
-                    max_iterations: int = DEFAULT_MAX_ITERATIONS
+                    max_iterations: int = DEFAULT_MAX_ITERATIONS,
+                    judge_enabled: bool = True
                     ) -> RagAnswer:
     """Search-first: retrieval -> генерация -> LLM Judge-цикл покрытия."""
     profile, evidence = retrieve(question, k=k, **(retrieval_kwargs or {}))
@@ -157,19 +158,24 @@ def answer_question(question: str, llm: ChatLLM, *, k=6,
         return RagAnswer(question, NO_EVIDENCE_MESSAGE, (), profile, (),
                          llm.model, generation_mode='no_evidence')
 
-    judge = judge or LLMJudge(llm)
-    limit = max(1, min(max_iterations, len(evidence)))
+    judge = (judge or LLMJudge(llm)) if judge_enabled else None
+    limit = max(1, min(max_iterations, len(evidence))) if judge_enabled else 1
     best: RagAnswer | None = None
     for iteration in range(1, limit + 1):
-        subset = evidence[:iteration]
+        subset = evidence[:iteration] if judge_enabled else evidence
         context = evidence_context(subset)
-        prompt = (f'Вопрос: {question}\n\nФрагменты (top-{iteration} '
+        prompt = (f'Вопрос: {question}\n\nФрагменты (top-{len(subset)} '
                  f'после гибридного поиска и reranker):\n{context}\n\n'
                  f'Дай итоговый ответ.')
         text = llm.generate([
             {'role': 'system', 'content': GROUNDED_SYSTEM_PROMPT},
             {'role': 'user', 'content': prompt},
         ])
+        if not judge_enabled:
+            return RagAnswer(
+                question, text, _citations_from_text(text, subset), profile,
+                tuple(subset), llm.model, generation_mode='hybrid_unverified',
+                evidence_used=len(subset), iterations=1)
         verdict = judge.evaluate(question, text, context)
         candidate = RagAnswer(
             question, text, _citations_from_text(text, subset), profile,

@@ -1,0 +1,14 @@
+{
+  "timing": "Source review before GNN scoring or training; all 50 remain in denominator.",
+  "metric": "Known source-fragment hit only; not complete-answer evidence sufficiency.",
+  "source_scope_caveats": {
+    "N50-MET-RU-0583": "Question requests two institutions; matched Sentence mentions only one.",
+    "N50-MET-RU-0926": "Matched Sentence states a general shape change; exact temperatures and shapes require surrounding context.",
+    "N50-MET-RU-0746": "Matched Sentence covers cobalt loss phase, but not the requested extraction percentage.",
+    "N50-MET-RU-0895": "Matched Sentence covers sanitary/environmental benefits; the reference lists additional details from context.",
+    "N50-MET-RU-0048": "Extracted Sentence is truncated after laboratory-stage wording.",
+    "N50-MET-RU-0732": "Matched Sentence contains an anaphoric flow reference; antecedent needs surrounding context.",
+    "N50-MET-RU-0509": "Matched Sentence uses an anaphoric machine reference; antecedent needs surrounding context."
+  },
+  "action": "Do not drop these cases based on retrieval; retain denominator50 and disclose source sufficiency limitation."
+}

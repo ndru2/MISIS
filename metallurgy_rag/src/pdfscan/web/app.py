@@ -38,16 +38,25 @@ def show_evidence(items, cited_ids):
 
 
 _MODE_LABELS = {
+    'hybrid_unverified': '⚠️ RAG-ответ без проверки Judge (проверка отключена)',
     'hybrid': '✅ RAG-ответ подтверждён LLM Judge',
     'hybrid_partial': '⚠️ RAG-ответ, но Judge не достиг порога покрытия',
     'llm_only': '🤖 только LLM (явный opt-in, без подтверждения источниками)',
     'no_evidence': '🚫 релевантных документов не найдено',
 }
 
+_GRAPH_LABELS = {
+    'query_subgraph': 'Две GNN — поиск подграфов',
+    'heuristic': 'Прежний поиск Neo4j',
+}
+
 
 def show_answer(payload, *, on_fallback=None, key=''):
     profile = payload.get('profile') or {}
     st.caption('Методы поиска: ' + ', '.join(profile.get('methods', [])))
+    backend = (profile.get('graph_settings') or {}).get('backend')
+    if backend:
+        st.caption('Графовый поиск: ' + _GRAPH_LABELS.get(backend, backend))
     mode = payload.get('generation_mode', 'no_evidence')
     if mode == 'no_evidence':
         st.warning(payload['answer'])
@@ -75,6 +84,10 @@ def show_answer(payload, *, on_fallback=None, key=''):
         st.write('Кандидаты по каналам:', profile.get('channel_counts', {}))
         st.write('Векторные каналы:', ', '.join(profile.get('vector_kinds', [])))
         st.write('Итоговые каналы:', ', '.join(profile.get('channels', [])))
+        selection = profile.get('candidate_selection') or {}
+        if selection.get('protected_channels'):
+            st.write('Кандидатов GNN сохранено до reranker:',
+                     selection.get('protected_count', 0))
         st.write('RRF-кандидатов:', profile.get('candidate_count', 0),
                  '; после reranker:', profile.get('accepted_count', 0),
                  '; порог:', profile.get('relevance_threshold', 0))
@@ -124,9 +137,17 @@ with st.sidebar:
               'например qwen/qwen3.6-35b-a3b; ключ OpenRouter остаётся на сервере.'))
     methods = st.multiselect(
         'Методы поиска (любое сочетание)', ['vector', 'bm25', 'graph'],
-        default=['vector', 'bm25'],
+        default=['vector', 'bm25', 'graph'],
         format_func=lambda name: {'vector': 'Вектор', 'bm25': 'Индекс (BM25)',
-                                  'graph': 'Граф (Neo4j)'}[name])
+                                  'graph': 'Граф'}[name])
+    graph_backends = tuple(_GRAPH_LABELS)
+    graph_default = os.environ.get('RAG_GRAPH_BACKEND', 'query_subgraph')
+    graph_backend = st.selectbox(
+        'Графовый поиск', graph_backends,
+        index=graph_backends.index(graph_default) if graph_default in graph_backends else 0,
+        format_func=lambda name: _GRAPH_LABELS[name], disabled='graph' not in methods,
+        key='graph_backend',
+        help='Две GNN ищут по подготовленному индексу. Прежний поиск обращается к Neo4j.')
     if not methods:
         st.warning('Выберите хотя бы один метод поиска.')
     evidence_k = st.slider('Число фрагментов источников', min_value=1, max_value=12, value=6)
@@ -136,7 +157,7 @@ with st.sidebar:
     st.caption('Qdrant и retrieval настраиваются на FastAPI-сервере, а не в браузере.')
 
 def ask_api(question: str, *, allow_llm_fallback: bool = False,
-            selected_methods=None) -> dict:
+            selected_methods=None, selected_graph_backend=None) -> dict:
     request = {
         'question': question,
         'methods': methods if selected_methods is None else selected_methods,
@@ -145,11 +166,13 @@ def ask_api(question: str, *, allow_llm_fallback: bool = False,
         'model': model,
         'allow_llm_fallback': allow_llm_fallback,
     }
+    if 'graph' in request['methods']:
+        request['graph_backend'] = selected_graph_backend or graph_backend
     if judge_model.strip():
         request['judge_model'] = judge_model.strip()
     if base_url.strip():
         request['base_url'] = base_url.strip()
-    response = httpx.post(f'{api_url}/api/answer', json=request, timeout=240)
+    response = httpx.post(f'{api_url}/api/answer', json=request, timeout=600)
     if response.is_error:
         try:
             detail = response.json().get('detail')
@@ -168,10 +191,12 @@ for index, item in enumerate(st.session_state.messages):
     with st.chat_message(item['role']):
         if item['role'] == 'assistant':
             def _fallback(index=index, question=item.get('question', ''),
-                          selected=item['payload'].get('profile', {}).get('methods')):
+                          selected=item['payload'].get('profile', {}).get('methods'),
+                          backend=(item['payload'].get('profile', {}).get('graph_settings') or {}).get('backend')):
                 try:
                     st.session_state.messages[index]['payload'] = ask_api(
-                        question, allow_llm_fallback=True, selected_methods=selected)
+                        question, allow_llm_fallback=True, selected_methods=selected,
+                        selected_graph_backend=backend)
                 except (httpx.HTTPError, RuntimeError) as exc:
                     st.error(f'Не удалось получить ответ от FastAPI: {exc}')
                     return
@@ -196,10 +221,12 @@ if question:
         if payload:
             new_index = len(st.session_state.messages)
 
-            def _fallback(index=new_index, question=question, selected=tuple(methods)):
+            def _fallback(index=new_index, question=question, selected=tuple(methods),
+                          backend=graph_backend):
                 try:
                     st.session_state.messages[index]['payload'] = ask_api(
-                        question, allow_llm_fallback=True, selected_methods=selected)
+                        question, allow_llm_fallback=True, selected_methods=selected,
+                        selected_graph_backend=backend)
                 except (httpx.HTTPError, RuntimeError) as exc:
                     st.error(f'Не удалось получить ответ от FastAPI: {exc}')
                     return

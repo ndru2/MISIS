@@ -20,6 +20,10 @@ data/
 kg_rag/dump/
 rag_index/
 reports/
+output/
+outputs/
+tmp/
+models/
 
 # Сборка пакета
 *.egg-info/
@@ -32,5 +36,17 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .ruff_cache/
+.codex-finalizer/
+.codex-pptx-build/
+# Learned graph policy weights and large experiment artifacts.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+*.npz
+*.sqlite
+*.sqlite-*
 *.xlsx
 *.log

@@ -56,6 +56,61 @@ def test_fusion_ranks_and_provenance():
     assert hits[0]['retrieval_channels'] == ['text', 'bm25']
 
 
+def test_gnn_pool_survives_multiple_flat_votes_without_growing_budget():
+    flat = [{'unit_id': f'v{i}'} for i in range(8)]
+    neural = [{'unit_id': f'kg:{i}'} for i in range(4)]
+    rankings = {'dense_text': flat, 'dense_chemistry': flat, 'bm25': flat, 'graph': neural}
+    old, _ = retrieval.select_candidate_pool(rankings, 8)
+    assert not any(h['unit_id'].startswith('kg:') for h in old)
+    pool, trace = retrieval.select_candidate_pool(rankings, 8, protected_channels=('graph',))
+    assert len(pool) == 8
+    assert {h['unit_id'] for h in pool if 'graph' in h['retrieval_channels']} == {'kg:0','kg:1','kg:2','kg:3'}
+    assert trace['protected_count'] == 4
+    assert trace['retained_channel_counts']['graph'] == 4
+    assert not any(uid.startswith('kg:') for uid in trace['budget_removed_ids'])
+    assert all(h['retrieval_channels'] == ['graph'] for h in pool if h['unit_id'].startswith('kg:'))
+
+
+def test_protected_parent_wins_dedup_and_oversized_pool_is_explicit():
+    rankings = {'dense_text': [{'unit_id':'child','parent_chunk_id':'p'}],
+                'bm25': [{'unit_id':'child','parent_chunk_id':'p'}],
+                'graph': [{'unit_id':'kg:1','parent_chunk_id':'p'}, {'unit_id':'kg:2'}]}
+    pool, trace = retrieval.select_candidate_pool(rankings, 2, protected_channels=('graph',))
+    assert {h['unit_id'] for h in pool} == {'kg:1','kg:2'}
+    assert trace['parent_dedup_removed_ids'] == ['child']
+    with pytest.raises(ValueError, match='exceeds'):
+        retrieval.select_candidate_pool(rankings, 1, protected_channels=('graph',))
+
+
+def test_query_subgraph_protection_stops_before_relevance_gate(monkeypatch):
+    flat=[{'unit_id':f'v{i}','text':'flat'} for i in range(256)]
+    neural=[{'unit_id':f'kg:{i}','text':'neural'} for i in range(128)]
+    monkeypatch.setattr(qdrant_index,'search',lambda *a,**kw:{'dense_text':flat,'bm25':flat})
+    monkeypatch.setattr(graph,'search',lambda *a,**kw:neural)
+    class Gate:
+        def score(self, query, texts):
+            assert sum('neural' in text for text in texts)==128
+            return [.1 if 'neural' in text else .9 for text in texts]
+    profile, evidence=retrieval.retrieve('test',methods=retrieval.METHODS,
+        graph_backend='query_subgraph',query_subgraph_config={'pool':128},reranker=Gate())
+    assert profile.candidate_count==256
+    assert profile.candidate_selection['protected_count']==128
+    assert all('graph' not in e.retrieval_channels for e in evidence)
+
+
+def test_fusion_setting_is_consumed_outside_graph_encoder(monkeypatch):
+    from pdfscan.rag.query_subgraph import engine
+    seen={}
+    def search(query, **kwargs):
+        seen.update(kwargs)
+        return []
+    monkeypatch.setattr(engine,'search',search)
+    config={'run_dir':'frozen','pool':128,'fusion_policy':'rrf'}
+    assert graph.search('question',backend='query_subgraph',query_subgraph_config=config)==[]
+    assert seen['config']=={'run_dir':'frozen','pool':128}
+    assert config['fusion_policy']=='rrf'
+
+
 @pytest.mark.parametrize('methods', [[], ['unknown']])
 def test_invalid_methods(methods):
     with pytest.raises(ValueError):

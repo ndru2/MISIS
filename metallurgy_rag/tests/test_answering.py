@@ -171,3 +171,17 @@ def test_prompts_describe_grounded_and_standalone_modes():
     assert 'самостоятельный' in answering.STANDALONE_SYSTEM_PROMPT.lower()
     assert ('не подтверждён источниками'
            in answering.STANDALONE_SYSTEM_PROMPT.lower())
+
+
+def test_disabled_judge_generates_once_with_all_evidence(monkeypatch):
+    profile = QueryProfile('вопрос', ('text',), {}, ('text',))
+    evidence = [_evidence('a'), _evidence('b')]
+    monkeypatch.setattr(answering, 'retrieve', lambda *a, **kw: (profile, evidence))
+    llm = FakeLLM(['Ответ [E1][E2]'])
+    judge = FakeJudge([])
+    result = answering.answer_question('вопрос', llm, judge=judge, judge_enabled=False)
+    assert result.generation_mode == 'hybrid_unverified'
+    assert result.judge_score is None
+    assert result.evidence_used == 2
+    assert len(llm.calls) == 1
+    assert not judge.calls

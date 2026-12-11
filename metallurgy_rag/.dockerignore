@@ -24,6 +24,11 @@ data/
 rag_index/
 reports/
 models/
+output/
+outputs/
+tmp/
+.codex-finalizer/
+.codex-pptx-build/
 datasets/
 *.xlsx
 

@@ -1,0 +1,23 @@
+{
+  "created_at_utc": "2026-10-26T15:26:22.816804+00:00",
+  "source": "local Neo4j, READ session; existing restored volume",
+  "source_dump_reference": "kg_rag/dump/neo4j.dump (not reloaded or hash-verified against live volume)",
+  "source_document_count": 1,
+  "source_sentence_count": 6,
+  "source_statement_count": 15,
+  "draft_case_count": 8,
+  "human_reviewed_case_count": 8,
+  "training_eligible_case_count": 0,
+  "selection": "Convenience pilot: six Russian sentences about temperature, crystallization and alloys; not a representative graph sample.",
+  "graph_scope": "REL plus Statement frames and Sentence text; no exhaustive neighbour/action enumeration",
+  "files": [
+    "README.md",
+    "REVIEW.md",
+    "annotations.jsonl",
+    "source_snapshot.json"
+  ],
+  "pilot_accepted_case_count": 8,
+  "pending_case_count": 0,
+  "review_scope": "User provisionally accepted all eight pilot examples and proposed assessments in chat; per-field correctness and policy actions remain unverified.",
+  "reviewed_on": "2026-10-26"
+}

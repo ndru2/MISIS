@@ -1,0 +1,57 @@
+{
+  "status": "frozen_before_retrieval",
+  "dataset": "diagnostic50_20261129_v1",
+  "count": 50,
+  "questions_language": "ru",
+  "source_documents": 8,
+  "source_corpora": {
+    "Книги по цветной металлургии": 23,
+    "Переработка шлаков Cu, Co и Ni шлаков": 13,
+    "Литература по медным шлакам": 7,
+    "Прочее по Cu, Co и Ni": 7
+  },
+  "source_languages": {
+    "ru": 30,
+    "en": 20
+  },
+  "source_split": "previously held-out test documents only; never train/validation families",
+  "selection": "50 assistant-authored natural questions over distinct source sentences, source-grounded diagnostic; selected before search outcomes",
+  "leakage_checks": {
+    "train_validation_sentence_overlap": 0,
+    "old_task_question_overlap": 0,
+    "duplicate_target_sentences": 0
+  },
+  "frozen_index": "/Users/andrejsuhanov/Applications/MISIS/metallurgy_rag/reports/graph_search/query_subgraph_pairs_v2/candidates.json",
+  "index_sha256": "96f4d2389e389894b990239a8683b9dea99a8f89fa3fbc6914f19228b8a3b4aa",
+  "file_sha256": {
+    "inputs.jsonl": "93e333bdd274b48626802718b74ea6ea1d51787086064818f0ca2d0caf6ad32d",
+    "gold.jsonl": "e61e87d1ab4d1483e4fb11f02944572023147b7128f576113a552c2c5db6ad0a",
+    "manual_query_graphs.jsonl": "2f9e0835885c1048b9f4a3deb63083d5e29b3354334e1b2429e7a39019a1810a"
+  },
+  "checkpoints": {
+    "paired_gat-0.pt": "c156cc4153359fff78931488a8ca972ce15f529c27dd17966343cfff1a215082",
+    "paired_gat-1.pt": "772ec69fb94c2bb202487084d63e688e31de420a9a5b014eb6ca83220721a1ce",
+    "paired_gat-2.pt": "70c080222fe989dbe3bdbf6b4b7d91ec4b71e182073bb168e933ec3a80080cf8"
+  },
+  "protocol": {
+    "primary": "known source-fragment hit@1/8/128/256, MRR@256; a fragment may be carried by any Statement with identical normalized Sentence",
+    "unknown_relevance": "Unlabelled retrieved fragments are not false positives; no precision claim",
+    "gnn": "frozen paired GAT, seeds 0/1/2; separate node/edge pools128 + full RRF union",
+    "controls": [
+      "frozen E5 same subgraph index, same question and dictionary hints",
+      "frozen E5 raw question without hints",
+      "old graph_core snapshot adapter depth1 paths40 output256"
+    ],
+    "parser": "same production Qwen query parser, local temporary Ollama 11435; manual question graphs evaluated separately",
+    "no_training": true,
+    "no_answer_generation": true,
+    "no_reranker": true
+  },
+  "limitations": [
+    "Only 8 previously held-out source documents; the source corpus has been inspected before.",
+    "Source-derived authored questions, not independent real-user or expert scientific QA.",
+    "All target fragments are covered by this fixed snapshot; absent-document performance is not measured.",
+    "EN passages are tested through RU queries; no matched-language causal claim.",
+    "Equal output cutoffs do not equal preprocessing or database read budgets."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "status": "frozen_before_training_and_retrieval",
+  "count": 50,
+  "questions_language": "ru",
+  "source_sentence_language": "ru",
+  "source_documents": 12,
+  "unique_source_sentences": 47,
+  "source": "outputs/metallurgy_qa_native_v1/answers_ru.jsonl",
+  "selection": "New held-out test documents only; answerable; unique exact normalized quote/Sentence containment; hash/round-robin source balancing.",
+  "excluded_old_train_validation_sentence_overlap": true,
+  "limitations": [
+    "Previously model-generated and model-checked QA1000, expert review pending.",
+    "Known source-fragment retrieval only; a Sentence hit does not prove sufficient scientific evidence.",
+    "Several questions may share a source sentence; uncertainty should be grouped by source."
+  ],
+  "files": {
+    "inputs.jsonl": "cd56de58118f1a33711a31fa927149863bdc4c06e76b5aed14c31153e9524080",
+    "gold.jsonl": "dfa56679d0b0d17cb3defa92031be1eeec5d91394b56695bbd95de0edcdc43c9"
+  }
+}

@@ -37,6 +37,8 @@ rag = ["faiss-cpu", "rank-bm25", "nltk", "transformers", "torch",
 # а клиент — подключить к удалённому FastAPI.
 web = ["fastapi", "uvicorn[standard]", "streamlit"]
 dev = ["pytest"]
+# CPU-capable native PyTorch GAT; PyG and pretrained text models are not required.
+graph-learning = ["torch", "neo4j>=5,<6"]
 
 [project.scripts]
 # Этапы конвейера идут в том порядке, в котором их запускают.

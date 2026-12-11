@@ -1,0 +1,99 @@
+{"id": "T01", "kind": "table", "query": "Typical Cu content of KCM flash smelting furnace slag Table I", "lang": "en", "doc": "Chikashi", "contains": ["19.46"], "filters": {"has_table": true}}
+{"id": "T02", "kind": "table", "query": "SCF slag typical analysis copper mass percent Chikashi Table I", "lang": "en", "doc": "Chikashi", "contains": ["5.48"], "filters": {"has_table": true}}
+{"id": "T03", "kind": "table", "query": "Fe/SiO2 ratio of SCF slag April 2010 Chikashi Table III", "lang": "en", "doc": "Chikashi", "contains": ["1.10"], "filters": {"has_table": true}}
+{"id": "T04", "kind": "table", "query": "SiO2 in flash smelting furnace slag KCM Table I", "lang": "en", "doc": "Chikashi", "contains": ["25.69"], "filters": {"has_table": true}}
+{"id": "T05", "kind": "table", "query": "Copper extraction investment costs for 0.5% Cu ore Table 21.1", "lang": "en", "doc": "Devenport", "contains": ["0.5% Cu"], "filters": {"has_table": true}}
+{"id": "T06", "kind": "table", "query": "Smelter investment costs flash furnace flash converter Table 21.6", "lang": "en", "doc": "Devenport", "contains": ["Table 21.6"], "filters": {"has_table": true}}
+{"id": "T07", "kind": "table", "query": "Operating details of Vanyukov furnaces at Balkhash and Norilsk Table 7.6", "lang": "en", "doc": "Devenport", "contains": ["Balkhash"], "filters": {"has_table": true}}
+{"id": "T08", "kind": "table", "query": "Impurity distribution during Peirce-Smith converting of matte Table 8.5", "lang": "en", "doc": "Devenport", "contains": ["8.5"], "filters": {"has_table": true}}
+{"id": "T09", "kind": "table", "query": "Таблица выбросов SO2 после утилизации диоксида серы НДТ 21", "lang": "ru", "doc": "ИТС 12-2019", "contains": ["НДТ 21"], "filters": {"has_table": true}}
+{"id": "T10", "kind": "table", "query": "Таблица выбросов серной кислоты электролитическое рафинирование ИТС", "lang": "ru", "doc": "ИТС 12-2019", "contains": ["4.22"], "filters": {"has_table": true}}
+{"id": "T11", "kind": "table", "query": "Распределение металлов при флотации файлштейна Североникель таблица", "lang": "ru", "doc": "Кобальт. В 2 т", "contains": ["Североникель"], "filters": {"has_table": true}}
+{"id": "T12", "kind": "table", "query": "Тепловой баланс процесса Норанда 34 % O2 на 1 т шихты", "lang": "ru", "doc": "файнште", "contains": ["Норанда"], "filters": {"has_table": true}}
+{"id": "T13", "kind": "table", "query": "Mineral composition of high-grade nickel matte Table 2", "lang": "en", "doc": "файнште", "contains": ["high-grade nickel matte"], "filters": {"has_table": true}}
+{"id": "T14", "kind": "table", "query": "Electric furnace smelters PGM producers Table V", "lang": "en", "doc": "файнште", "contains": ["PGM"], "filters": {"has_table": true}}
+{"id": "T15", "kind": "table", "query": "BNC concentrate specifications before 1998 Table IV Bindura", "lang": "en", "doc": "файнште", "contains": ["BNC"], "filters": {"has_table": true}}
+{"id": "T16", "kind": "table", "query": "TABLE 9.3 Physical details of Mitsubishi coppermaking systems 2001", "lang": "en", "doc": "Schlesinger", "contains": ["Mitsubishi"], "filters": {"has_table": true}}
+{"id": "T17", "kind": "table", "query": "TABLE 7.5 impurity distribution during Teniente smelting Harris 1999", "lang": "en", "doc": "Schlesinger", "contains": ["Teniente"], "filters": {"has_table": true}}
+{"id": "T18", "kind": "table", "query": "TABLE 15.1 copper minerals normally found in leach heaps", "lang": "en", "doc": "Schlesinger", "contains": ["Leach Heaps"], "filters": {"has_table": true}}
+{"id": "T19", "kind": "table", "query": "Извлечение кобальта в файлштейн плавильный цех Североникеля 1972-1984", "lang": "ru", "doc": "файнште", "contains": ["Североникел"], "filters": {"has_table": true}}
+{"id": "T20", "kind": "table", "query": "Table 5.1 selected smelter modernization projects 2000 to 2020 Davenport", "lang": "en", "doc": "Devenport", "contains": ["modernization"], "filters": {"has_table": true}}
+{"id": "F01", "kind": "formula", "query": "Stokes law settling of copper droplets in slag g acceleration due to gravity", "lang": "en", "doc": "Chikashi", "contains": ["acceleration due to gravity"], "filters": {"has_formula": true}}
+{"id": "F02", "kind": "formula", "query": "Константа распределения никеля и кальция K_Ni/Ca уравнение 5.22", "lang": "ru", "doc": "Кобальт. В 2 т", "contains": ["5.22"], "filters": {"has_formula": true}}
+{"id": "F03", "kind": "formula", "query": "Реакция 2CuCl + Cl2 = 2CuCl2 уравнение 41.4", "lang": "ru", "doc": "файнште", "contains": ["CuCl"], "filters": {"has_formula": true}}
+{"id": "F04", "kind": "formula", "query": "Растворение магнетита Fe3O4 в серной кислоте уравнение 43.12", "lang": "ru", "doc": "файнште", "contains": ["FeSO"], "filters": {"has_formula": true}}
+{"id": "F05", "kind": "formula", "query": "C + O2 → CO2 reaction 77 nickel smelting", "lang": "en", "doc": "файнште", "contains": ["CO"], "filters": {"has_formula": true}}
+{"id": "F06", "kind": "formula", "query": "Константа равновесия по электрохимическим потенциалам K_a Вольдман", "lang": "ru", "doc": "Вольдман", "contains": ["равновес"], "filters": {"has_formula": true}}
+{"id": "F07", "kind": "formula", "query": "Скорость растворения d(1-α)/dτ = -K S C_NH3 уравнение 5.42", "lang": "ru", "doc": "Вольдман", "contains": ["5.42"], "filters": {"has_formula": true}}
+{"id": "F08", "kind": "formula", "query": "j_Cu kinetic equation 5.72 copper leaching oxygen pressure", "lang": "ru", "doc": "Вольдман", "contains": ["5.72"], "filters": {"has_formula": true}}
+{"id": "F09", "kind": "formula", "query": "Cobalt distribution J_s = 0.233 + 0.057 J_m Matousek equation 10", "lang": "en", "doc": "Матюзек", "contains": ["0.233"], "filters": {"has_formula": true}}
+{"id": "F10", "kind": "formula", "query": "FeS2 adsorbed oxygen activated complex K Вольдман 5", "lang": "ru", "doc": "Вольдман", "contains": ["FeS"], "filters": {"has_formula": true}}
+{"id": "F11", "kind": "formula", "query": "Коэффициент распределения D = ([Me]исх - [Me n+])/[Me n+] уравнение 6.51", "lang": "ru", "doc": "Вольдман", "contains": ["6.51"], "filters": {"has_formula": true}}
+{"id": "F12", "kind": "formula", "query": "Восстановление металла водородом MeA + z/2 H2O уравнение гидрометаллургии", "lang": "ru", "doc": "Вольдман", "contains": ["H_{2}O"], "filters": {"has_formula": true}}
+{"id": "F13", "kind": "formula", "query": "Magnetite Fe3O4 formation in flash smelting furnace oxidation of iron", "lang": "en", "doc": "Chikashi", "contains": ["Fe"], "filters": {"has_formula": true}}
+{"id": "F14", "kind": "formula", "query": "Nernst relation RT/zF ln activity equation 7.20 Вольдман", "lang": "ru", "doc": "Вольдман", "contains": ["7.20"], "filters": {"has_formula": true}}
+{"id": "F15", "kind": "formula", "query": "Уравнение (dθ/dτ)_обр = K1 (1-θ)[O2] адсорбция кислорода 5.82", "lang": "ru", "doc": "Вольдман", "contains": ["5.82"], "filters": {"has_formula": true}}
+{"id": "U01", "kind": "unit", "query": "Энергия активации диссоциации деселенида вольфрама кДж/моль", "lang": "ru", "doc": "Зеликман", "contains": ["261"]}
+{"id": "U02", "kind": "unit", "query": "Энергия активации растворения 75-92 кДж/моль внутридиффузионное торможение", "lang": "ru", "doc": "Вольдман", "contains": ["75"]}
+{"id": "U03", "kind": "unit", "query": "Кажущаяся энергия активации внешнедиффузионного процесса 8-20 кДж/моль", "lang": "ru", "doc": "Вольдман", "contains": ["кДж/моль"]}
+{"id": "U04", "kind": "unit", "query": "ΔG° 298 = -1400 кДж/моль необратимая гетерогенная реакция", "lang": "ru", "doc": "Вольдман", "contains": ["-1400"]}
+{"id": "U05", "kind": "unit", "query": "Энтальпия сплава Y-Si при 1610 °C 78 кДж/моль", "lang": "ru", "doc": "Михайличенко", "contains": ["78"]}
+{"id": "U06", "kind": "unit", "query": "San Francisco electrowinning current density A/m2 highest in the world", "lang": "en", "doc": "Devenport", "contains": ["498"]}
+{"id": "U07", "kind": "unit", "query": "cleaned slag copper content below 0.4 wt% SMS Group", "lang": "en", "doc": "Devenport", "contains": ["0.4"]}
+{"id": "U08", "kind": "unit", "query": "Энергии активации De* 31.1 кДж/моль и k* 38.1 кДж/моль при 0.1 МПа", "lang": "ru", "doc": "файнште", "contains": ["31,1"]}
+{"id": "U09", "kind": "unit", "query": "Таблица стандартных энтальпий образования соединений РЗМ кДж/моль", "lang": "ru", "doc": "Михайличенко", "contains": ["кДж/моль"]}
+{"id": "U10", "kind": "unit", "query": "Энтальпия гидратации ионов кДж/моль поправка для катионов 0.08", "lang": "ru", "doc": "Вольдман", "contains": ["0,08"]}
+{"id": "U11", "kind": "unit", "query": "current efficiency greater than 92 percent Mantoverde San Francisco EW", "lang": "en", "doc": "Devenport", "contains": ["92"]}
+{"id": "U12", "kind": "unit", "query": "Температурный интервал диссоциации 1173-1423 K энтальпия реакции", "lang": "ru", "doc": "Зеликман", "contains": ["1173"]}
+{"id": "U13", "kind": "unit", "query": "энергия активации в интервале 40-70°C от 72 до 43 кДж/моль азотная кислота", "lang": "ru", "doc": "Вольдман", "contains": ["40"]}
+{"id": "U14", "kind": "unit", "query": "flash smelting furnace slag Cu 19.46 mass percent", "lang": "en", "doc": "Chikashi", "contains": ["19.46"]}
+{"id": "C01", "kind": "chemistry", "query": "SiO2 content of FSF slag at KCM Zambia", "lang": "en", "doc": "Chikashi", "contains": ["SiO"]}
+{"id": "C02", "kind": "chemistry", "query": "Fe3O4 magnetite in flash smelting furnace slag typical analysis", "lang": "en", "doc": "Chikashi", "contains": ["20.79"]}
+{"id": "C03", "kind": "chemistry", "query": "Cobalt in SCF slag mass percent Table I Chikashi", "lang": "en", "doc": "Chikashi", "contains": ["0.76"]}
+{"id": "C04", "kind": "chemistry", "query": "Реакция углерода с кислородом до CO2 в никелевой плавке", "lang": "ru", "doc": "файнште", "contains": ["CO"]}
+{"id": "C05", "kind": "chemistry", "query": "MgO-SiO2-Fe2O3 triple invariable points Table 5.3", "lang": "en", "doc": "файнште", "contains": ["MgO"]}
+{"id": "C06", "kind": "chemistry", "query": "Al2O3 in SCF slag typical analysis Zambia", "lang": "en", "doc": "Chikashi", "contains": ["Al"]}
+{"id": "C07", "kind": "chemistry", "query": "Выщелачивание пирита кислородом FeS2 гидрометаллургия", "lang": "ru", "doc": "Вольдман", "contains": ["FeS"]}
+{"id": "C08", "kind": "chemistry", "query": "extraction and recycling of cobalt from primary and secondary resources", "lang": "en", "doc": "Медные кобальтсодержащие", "contains": ["cobalt"]}
+{"id": "C09", "kind": "chemistry", "query": "primary and secondary phases in copper-cobalt smelting slags Copperbelt", "lang": "en", "doc": "Минералогия", "contains": ["Copperbelt"]}
+{"id": "C10", "kind": "chemistry", "query": "laterite saprolitic ore New Caledonia nickel mineralization", "lang": "en", "doc": "файнште", "contains": ["Caledonia"]}
+{"id": "C11", "kind": "chemistry", "query": "high-grade nickel matte mineral composition pentlandite", "lang": "en", "doc": "файнште", "contains": ["matte"]}
+{"id": "C12", "kind": "chemistry", "query": "sulfuric acid double absorption plants heat recovery Table 12.5", "lang": "en", "doc": "Schlesinger", "contains": ["Sulfuric"]}
+{"id": "C13", "kind": "chemistry", "query": "НДТ снижение выбросов SO2 производство никеля и кобальта", "lang": "ru", "doc": "ИТС 12-2019", "contains": ["SO"]}
+{"id": "C14", "kind": "chemistry", "query": "cobalt recovery flowsheets from nickel and copper-nickel ores", "lang": "en", "doc": "Технологические схемы извлечения кобальта", "contains": ["cobalt"]}
+{"id": "P01", "kind": "prose", "query": "slag cleaning furnace operations at KCM Zambia Chikashi", "lang": "en", "doc": "Chikashi", "contains": ["Cleaning Furnace"]}
+{"id": "P02", "kind": "prose", "query": "Mufulira smelter upgrade Industry smelting on the Zambian Copperbelt", "lang": "en", "doc": "Mufulira smelter upgrade", "contains": ["MUFULIRA"]}
+{"id": "P03", "kind": "prose", "query": "ISASMELT at Mufulira increased flexibility Zambian copperbelt", "lang": "en", "doc": "Перерабатывает медно-кобальтовые", "contains": ["ISASMELT"]}
+{"id": "P04", "kind": "prose", "query": "Vanyukov process commercialized at Norilsk smelter 1977", "lang": "en", "doc": "Devenport", "contains": ["1977"]}
+{"id": "P05", "kind": "prose", "query": "Освоение процесса Ванюкова для переработки окисленных никелевых руд", "lang": "ru", "doc": "файнште", "contains": ["Ванюков"]}
+{"id": "P06", "kind": "prose", "query": "Плавка медно-никелевой руды на штейн в печи Ванюкова", "lang": "ru", "doc": "файнште", "contains": ["Ванюков"]}
+{"id": "P07", "kind": "prose", "query": "Outotec Ausmelt top submerged lance TSL technology", "lang": "en", "doc": "файнште", "contains": ["Ausmelt"]}
+{"id": "P08", "kind": "prose", "query": "Anglo Platinum process route Waterval smelter", "lang": "en", "doc": "файнште", "contains": ["Platinum"]}
+{"id": "P09", "kind": "prose", "query": "Bindura Nickel Corporation smelter operations", "lang": "en", "doc": "файнште", "contains": ["Bindura"]}
+{"id": "P10", "kind": "prose", "query": "direct Outokumpu nickel flash smelting state of the art", "lang": "en", "doc": "файнште", "contains": ["Outokumpu"]}
+{"id": "P11", "kind": "prose", "query": "tapping of PGM-Ni mattes industry survey", "lang": "en", "doc": "файнште", "contains": ["PGM"]}
+{"id": "P12", "kind": "prose", "query": "Nchanga smelter Codelco Chile pyrometallurgical techniques", "lang": "en", "doc": "Нкана", "contains": ["Codelco"]}
+{"id": "P13", "kind": "prose", "query": "copper smelting in Southern Africa overview", "lang": "en", "doc": "Обзор производства меди", "contains": ["Africa"]}
+{"id": "P14", "kind": "prose", "query": "Непрерывное конвертирование медных и медно-никелевых штейнов", "lang": "ru", "doc": "файнште", "contains": ["конвертирован"]}
+{"id": "P15", "kind": "prose", "query": "НИКЕЛЕВЫЕ ПРЕДПРИЯТИЯ КИТАЙСКОЙ НАРОДНОЙ РЕСПУБЛИКИ", "lang": "ru", "doc": "файнште", "contains": ["КИТАЙ"]}
+{"id": "P16", "kind": "prose", "query": "reducing electric melting of copper-cobalt ores and concentrates", "lang": "en", "doc": "Электропечное восстановление", "contains": ["cobalt"]}
+{"id": "P17", "kind": "prose", "query": "cobalt from slag lessons in transition from laboratory to industry", "lang": "en", "doc": "Извлечение кобальта из шлака", "contains": ["SLAG"]}
+{"id": "P18", "kind": "prose", "query": "ПИРОМЕТАЛЛУРГИЧЕСКИЕ ТЕХНОЛОГИИ ПЕРЕРАБОТКИ СУЛЬФИДНЫХ МЕДНО-НИКЕЛЕВЫХ", "lang": "ru", "doc": "файнште", "contains": ["СУЛЬФИДН"]}
+{"id": "X01", "kind": "crosslingual", "query": "содержание меди в шлаке печи взвешенной плавки KCM таблица", "lang": "ru", "doc": "Chikashi", "contains": ["19.46"]}
+{"id": "X02", "kind": "crosslingual", "query": "оксид кремния в шлаке очистки KCM mass percent", "lang": "ru", "doc": "Chikashi", "contains": ["30.93"]}
+{"id": "X03", "kind": "crosslingual", "query": "печь Ванюкова Balkhash operating details table", "lang": "ru", "doc": "Devenport", "contains": ["Vanyukov"]}
+{"id": "X04", "kind": "crosslingual", "query": "плотность тока электроэкстракции меди ампер на квадратный метр San Francisco", "lang": "ru", "doc": "Devenport", "contains": ["498"]}
+{"id": "X05", "kind": "crosslingual", "query": "Gibbs energy of formation kJ/mol rare earth compounds table", "lang": "en", "doc": "Михайличенко", "contains": ["кДж/моль"]}
+{"id": "X06", "kind": "crosslingual", "query": "Vanyukov furnace for oxidized nickel ore processing", "lang": "en", "doc": "файнште", "contains": ["Ванюков"]}
+{"id": "X07", "kind": "crosslingual", "query": "best available techniques nickel cobalt production SO2 emissions Russia", "lang": "en", "doc": "ИТС 12-2019", "contains": ["SO"]}
+{"id": "X08", "kind": "crosslingual", "query": "энергия активации кДж на моль tungsten diselenide dissociation", "lang": "ru", "doc": "Зеликман", "contains": ["261"]}
+{"id": "X09", "kind": "crosslingual", "query": "slag cleaning furnace cobalt content mass percent Zambia", "lang": "en", "doc": "Chikashi", "contains": ["0.76"]}
+{"id": "X10", "kind": "crosslingual", "query": "конвертирование Пирса-Смита распределение примесей таблица Davenport", "lang": "ru", "doc": "Devenport", "contains": ["8.5"]}
+{"id": "L01", "kind": "filter", "query": "slag composition KCM Zambia 2010", "lang": "en", "doc": "Chikashi", "contains": ["KCM"], "filters": {"year": 2010}}
+{"id": "L02", "kind": "filter", "query": "производство никеля и кобальта справочник НДТ", "lang": "ru", "doc": "ИТС 12-2019", "contains": ["12"], "filters": {"lang": "ru", "doc_type": "standard"}}
+{"id": "L03", "kind": "filter", "query": "electrowinning tankhouse current density", "lang": "en", "doc": "Devenport", "contains": ["current"], "filters": {"has_table": true, "lang": "en"}}
+{"id": "L04", "kind": "filter", "query": "константа равновесия гидрометаллургия", "lang": "ru", "doc": "Вольдман", "contains": ["равновес"], "filters": {"has_formula": true, "lang": "ru"}}
+{"id": "L05", "kind": "filter", "query": "cobalt behavior in pyrometallurgical processes Matousek", "lang": "en", "doc": "Матюзек", "contains": ["cobalt"], "filters": {"year": 1993}}
+{"id": "L06", "kind": "filter", "query": "TSL processing review part II", "lang": "en", "doc": "файнште", "contains": ["TSL"], "filters": {"year": 2023}}
+{"id": "L07", "kind": "filter", "query": "Fe/SiO2 in SCF slag", "lang": "en", "doc": "Chikashi", "contains": ["SiO"], "filters": {"has_table": true}}
+{"id": "L08", "kind": "filter", "query": "Таблица 4 выбросы серной кислоты электролиз", "lang": "ru", "doc": "ИТС 12-2019", "contains": ["кислот"], "filters": {"has_table": true, "year": 2019}}

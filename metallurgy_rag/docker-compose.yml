@@ -68,6 +68,12 @@ services:
       RAG_JUDGE_TIMEOUT: ${RAG_JUDGE_TIMEOUT:-}
       RAG_JUDGE_THRESHOLD: ${RAG_JUDGE_THRESHOLD:-0.82}
       RAG_JUDGE_MAX_ITERATIONS: ${RAG_JUDGE_MAX_ITERATIONS:-3}
+      RAG_JUDGE_ENABLED: ${RAG_JUDGE_ENABLED:-true}
+      RAG_GRAPH_BACKEND: ${RAG_GRAPH_BACKEND:-query_subgraph}
+      RAG_GNN_RUN_DIR: /app/gnn
+      RAG_GNN_INDEX_MANIFEST: ${RAG_GNN_INDEX_MANIFEST:-expanded-0-index.json}
+      RAG_GRAPH_PARSER_URL: ${RAG_GRAPH_PARSER_URL:-http://host.docker.internal:11434}
+      RAG_GRAPH_PARSER_MODEL: ${RAG_GRAPH_PARSER_MODEL:-qwen3:8b}
       # The present metallurgy_search_units collection has 768-dimensional
       # vectors and was built with multilingual-e5-base.
       RAG_DENSE_MODEL: ${RAG_DENSE_MODEL:-intfloat/multilingual-e5-base}
@@ -81,6 +87,9 @@ services:
       # Sparse vocabulary belongs beside the Qdrant collection. It is tiny but
       # required for stable sparse-query IDs after a container restart.
       - ./data:/app/data
+      # Prebuilt GNN artifacts stay outside Git/image. SQLite WAL and the
+      # runtime text cache need a writable directory; records are not rebuilt.
+      - ${RAG_GNN_HOST_RUN_DIR:-./reports/graph_search/full_corpus_20261201_v1}:/app/gnn
       - hf_cache:/root/.cache/huggingface
     ports:
       - "8000:8000"
@@ -104,6 +113,7 @@ services:
     command: ["ui"]
     environment:
       RAG_API_URL: http://api:8000
+      RAG_GRAPH_BACKEND: ${RAG_GRAPH_BACKEND:-query_subgraph}
       RAG_LLM_PROVIDER: ${RAG_LLM_PROVIDER:-ollama}
       RAG_LLM_MODEL: ${RAG_LLM_MODEL:-qwen3:8b}
       RAG_LLM_BASE_URL: ${RAG_LLM_BASE_URL:-}

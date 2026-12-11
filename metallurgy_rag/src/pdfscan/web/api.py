@@ -5,6 +5,7 @@ from __future__ import annotations
 import logging
 import os
 from dataclasses import dataclass
+from pathlib import Path
 from typing import Literal
 
 from fastapi import FastAPI, HTTPException
@@ -17,13 +18,14 @@ from pdfscan.rag.judge import DEFAULT_COVERAGE_THRESHOLD, LLMJudge
 from pdfscan.rag.llm import LLMError, create_llm
 from pdfscan.rag.qdrant_index import DEFAULT_COLLECTION, DEFAULT_URL
 from pdfscan.rag.rerank import DEFAULT_RELEVANCE_THRESHOLD
+from pdfscan.paths import ROOT
 
 LOG = logging.getLogger(__name__)
 
 
 @dataclass(frozen=True)
 class ApiSettings:
-    """Настройки окружения; UI может переопределить только LLM-конфиг."""
+    """Сервер задаёт индекс; UI выбирает backend, но не пути к артефактам."""
 
     qdrant_url: str = DEFAULT_URL
     collection: str = DEFAULT_COLLECTION
@@ -42,6 +44,21 @@ class ApiSettings:
     judge_timeout_seconds: float | None = None
     coverage_threshold: float = DEFAULT_COVERAGE_THRESHOLD
     max_iterations: int = DEFAULT_MAX_ITERATIONS
+    judge_enabled: bool = True
+    graph_backend: str = 'query_subgraph'
+    gnn_run_dir: str = str(ROOT / 'reports/graph_search/full_corpus_20261201_v1')
+    gnn_index_manifest: str = 'expanded-0-index.json'
+
+    def __post_init__(self):
+        if self.graph_backend not in ('heuristic', 'query_subgraph'):
+            raise ValueError('RAG_GRAPH_BACKEND must be heuristic or query_subgraph')
+        if (not self.gnn_index_manifest or
+                Path(self.gnn_index_manifest).name != self.gnn_index_manifest):
+            raise ValueError('RAG_GNN_INDEX_MANIFEST must be a filename in RAG_GNN_RUN_DIR')
+
+    @property
+    def gnn_manifest_path(self) -> Path:
+        return Path(self.gnn_run_dir) / self.gnn_index_manifest
 
     @classmethod
     def from_env(cls) -> 'ApiSettings':
@@ -51,6 +68,11 @@ class ApiSettings:
         openrouter_key = os.environ.get('OPENROUTER_API_KEY')
         use_kg_openrouter = bool(openrouter_model and openrouter_key)
         return cls(
+            graph_backend=os.environ.get('RAG_GRAPH_BACKEND', 'query_subgraph'),
+            gnn_run_dir=os.environ.get('RAG_GNN_RUN_DIR') or cls.gnn_run_dir,
+            gnn_index_manifest=os.environ.get('RAG_GNN_INDEX_MANIFEST') or 'expanded-0-index.json',
+            judge_enabled=os.environ.get('RAG_JUDGE_ENABLED', 'true').lower()
+            not in ('false', '0', 'no', 'off'),
             qdrant_url=os.environ.get('RAG_QDRANT_URL', DEFAULT_URL),
             collection=os.environ.get(
                 'RAG_QDRANT_COLLECTION', DEFAULT_COLLECTION),
@@ -85,6 +107,7 @@ class AnswerRequest(BaseModel):
     methods: list[Literal['vector', 'bm25', 'graph']] = Field(
         default_factory=lambda: ['vector', 'bm25'], min_length=1, max_length=3)
     evidence_k: int = Field(default=6, ge=1, le=12)
+    graph_backend: Literal['heuristic', 'query_subgraph'] | None = None
     provider: Literal['ollama', 'openai-compatible'] | None = None
     model: str | None = Field(default=None, min_length=1, max_length=200)
     base_url: str | None = Field(default=None, max_length=500)
@@ -128,14 +151,40 @@ def create_app(settings: ApiSettings | None = None) -> FastAPI:
             'model': settings.model,
             'relevance_threshold': settings.relevance_threshold,
             'coverage_threshold': settings.coverage_threshold,
+            'judge_enabled': settings.judge_enabled,
             'judge_model': settings.judge_model or settings.model,
             'judge_provider': settings.judge_provider or settings.provider,
             'judge_timeout_seconds': (settings.judge_timeout_seconds
                                       or settings.timeout_seconds),
+            'graph_backend': settings.graph_backend,
+            # Presence is a lightweight check; runtime still validates hashes.
+            'gnn_index_present': settings.gnn_manifest_path.is_file(),
         }
 
     @app.post('/api/answer')
     async def answer(request: AnswerRequest):
+        retrieval_kwargs = {
+            'methods': request.methods,
+            'url': settings.qdrant_url,
+            'collection': settings.collection,
+            'relevance_threshold': settings.relevance_threshold,
+        }
+        if request.graph_backend is not None and 'graph' not in request.methods:
+            raise HTTPException(status_code=422, detail='graph_backend требует метод graph')
+        if 'graph' in request.methods:
+            backend = request.graph_backend or settings.graph_backend
+            retrieval_kwargs['graph_backend'] = backend
+            if backend == 'query_subgraph':
+                if not settings.gnn_manifest_path.is_file():
+                    raise HTTPException(status_code=503, detail=(
+                        'GNN-индекс недоступен. Настройте RAG_GNN_RUN_DIR и '
+                        'RAG_GNN_INDEX_MANIFEST на сервере и подключите веса и индекс.'))
+                retrieval_kwargs['query_subgraph_config'] = {
+                    'run_dir': settings.gnn_run_dir,
+                    'index_manifest': settings.gnn_index_manifest,
+                    'pool': 128,
+                    'fusion_policy': 'preserve_gnn',
+                }
         provider = request.provider or settings.provider
         model = request.model or settings.model
         base_url = request.base_url or settings.llm_base_url
@@ -145,13 +194,10 @@ def create_app(settings: ApiSettings | None = None) -> FastAPI:
                              timeout_seconds=settings.timeout_seconds)
             result = await run_in_threadpool(
                 answer_question, request.question, llm, k=request.evidence_k,
-                retrieval_kwargs={
-                    'methods': request.methods,
-                    'url': settings.qdrant_url,
-                    'collection': settings.collection,
-                    'relevance_threshold': settings.relevance_threshold,
-                },
-                judge=_judge_for(provider, model, base_url, request.judge_model),
+                retrieval_kwargs=retrieval_kwargs,
+                judge=(_judge_for(provider, model, base_url, request.judge_model)
+                       if settings.judge_enabled else None),
+                judge_enabled=settings.judge_enabled,
                 coverage_threshold=settings.coverage_threshold,
                 max_iterations=settings.max_iterations)
             no_evidence = result.generation_mode == 'no_evidence'
