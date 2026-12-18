@@ -1,0 +1,13 @@
+{
+  "hypothesis": "X будет голосовать за кандидата B",
+  "rules": [
+    {"id": "R1", "condition": "X проживает в Y", "mb": 0.8, "md": 0.3},
+    {"id": "R2", "condition": "X является членом партии Z", "mb": 0.75, "md": 0.25},
+    {"id": "R3", "condition": "X имеет возраст T", "mb": 0.4, "md": 0.5},
+    {"id": "R4", "condition": "X является ИП", "mb": 0.85, "md": 0.2}
+  ],
+  "evidence": [
+    {"first": "R1", "second": "R2", "operation": "И", "not_first": false, "not_second": false},
+    {"first": "R3", "second": "R4", "operation": "ИЛИ", "not_first": false, "not_second": false}
+  ]
+}
